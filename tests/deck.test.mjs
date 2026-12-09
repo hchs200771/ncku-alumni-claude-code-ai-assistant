@@ -6,8 +6,8 @@ const html = await readFile(new URL('../index.html', import.meta.url), 'utf8');
 const deckJs = await readFile(new URL('../js/deck.js', import.meta.url), 'utf8');
 const chapters = html.split('<section class="chapter"').slice(1);
 
-test('deck has 10 chapters', () => {
-  assert.equal(chapters.length, 10);
+test('deck has 11 chapters', () => {
+  assert.equal(chapters.length, 11);
 });
 
 test('every chapter opens with a why-slide (chapter 01 after the cover)', () => {

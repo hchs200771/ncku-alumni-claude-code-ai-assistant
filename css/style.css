@@ -404,6 +404,76 @@ kbd {
   font-size: 0.9rem;
 }
 
+.os-both {
+  align-self: flex-start;
+  display: inline-block;
+  margin: 8px 0 0;
+  padding: 2px 9px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
+.os-both + pre.cmd {
+  margin-top: 6px;
+}
+
+.cmd-list .card .os-both {
+  margin-bottom: 4px;
+}
+
+/* 課後問卷：保留 QR Code 的白底，桌面投影時整頁可見 */
+.slide[data-title='課後問卷'] {
+  padding-block: 8px;
+  gap: 6px;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.slide[data-title='課後問卷'] > p,
+.slide[data-title='課後問卷'] > h2 {
+  margin: 0;
+}
+
+.survey-block {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  flex-shrink: 0;
+}
+
+.survey-block img {
+  display: block;
+  box-sizing: content-box;
+  padding: 12px;
+  background: #fff;
+  border-radius: 9px;
+}
+
+.survey-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 18px;
+}
+
+.survey-contact h3,
+.survey-contact p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+@media (max-width: 640px) {
+  .survey-block {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
+
 .keyboard-hint {
   display: flex;
   gap: 12px;
