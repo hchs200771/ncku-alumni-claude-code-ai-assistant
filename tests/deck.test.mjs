@@ -10,10 +10,10 @@ test('deck has 11 chapters', () => {
   assert.equal(chapters.length, 11);
 });
 
-test('every chapter opens with a why-slide (chapter 01 after the cover)', () => {
+test('every chapter opens with a why-slide (prep after the how-to slide, chapter 01 after the cover)', () => {
   chapters.forEach((chapter, i) => {
     const slides = [...chapter.matchAll(/<section class="slide([^"]*)"/g)].map(m => m[1]);
-    const first = slides[0].includes('cover') ? slides[1] : slides[0];
+    const first = i === 0 || slides[0].includes('cover') ? slides[1] : slides[0];
     assert.ok(first.includes('why-slide'), `chapter ${i}`);
   });
 });

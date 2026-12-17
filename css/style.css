@@ -2,26 +2,27 @@
    主題色彩
    ========================================================== */
 
+/* 亮橘暖色系：跟 maxdoit.com／萬能麥斯同一家人，淺底投影也看得清楚 */
 :root {
   color-scheme: light;
-  --bg: #f4f3ed;
-  --surface: #fffefa;
-  --ink: #253a3b;
-  --muted: #5f6e6d;
-  --border: #d5dbd3;
-  --accent: #1f7360;
-  --accent-soft: #e2f0e8;
-  --shot-1: #ffc267;
-  --shot-2: #5bd6eb;
+  --bg: #fff5ea;
+  --surface: #fffdf9;
+  --ink: #3d2b1f;
+  --muted: #7c5f4b;
+  --border: #f0d7bd;
+  --accent: #c2510a;
+  --accent-soft: #ffe7cf;
+  --shot-1: #ffb03a;
+  --shot-2: #ff8a3d;
   --shot-3: #c3a6ff;
   --shot-4: #6ee7a0;
   --shot-5: #ff8ab4;
-  --warm: #e8ad61;
-  --warn-ink: #a35f0c; /* 「已修改」等警告文字，淺色底上要夠深 */
-  --shadow: 0 14px 45px #24352e12;
-  --terminal: #25313c;
-  --terminal-ink: #e2eee5;
-  --terminal-accent: #96dbc1;
+  --warm: #ff9f2e;
+  --warn-ink: #9a4a08; /* 「已修改」等警告文字，淺色底上要夠深 */
+  --shadow: 0 14px 45px #b25a1418;
+  --terminal: #2e211a;
+  --terminal-ink: #ffeee0;
+  --terminal-accent: #ffb066;
   --header-height: 64px;
   --footer-height: 77px;
   font-family:
@@ -36,17 +37,17 @@
 /* 深色：刻意不用接近黑色的背景，長時間看比較舒服 */
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --bg: #1e2430;
-  --surface: #293240;
-  --ink: #e8eee9;
-  --muted: #aab9bc;
-  --border: #455363;
-  --accent: #83d7bc;
-  --accent-soft: #324d49;
-  --warm: #e9b56e;
-  --warn-ink: #f0c27e;
-  --shadow: 0 14px 45px #10182533;
-  --terminal: #202a35;
+  --bg: #261a12;
+  --surface: #36251a;
+  --ink: #fff2e4;
+  --muted: #dcbda3;
+  --border: #5c4030;
+  --accent: #ffb066;
+  --accent-soft: #4d2f1c;
+  --warm: #ff9f2e;
+  --warn-ink: #ffc27e;
+  --shadow: 0 14px 45px #140a0433;
+  --terminal: #1f150f;
 }
 
 /* ==========================================================
@@ -64,7 +65,9 @@ html {
 
 body {
   margin: 0;
-  background: var(--bg);
+  background:
+    radial-gradient(1100px 520px at 85% -10%, color-mix(in srgb, var(--warm) 22%, transparent), transparent 65%),
+    var(--bg);
   color: var(--ink);
   font-size: 20px;
   line-height: 1.65;
@@ -327,7 +330,7 @@ kbd {
   display: block;
   width: var(--progress, 0%);
   height: 100%;
-  background: var(--accent);
+  background: linear-gradient(90deg, var(--accent), var(--warm));
   transition: width 0.3s;
 }
 
@@ -425,6 +428,67 @@ kbd {
   margin-bottom: 4px;
 }
 
+/* 電腦準備：一點一件事，分三組（系統需求／先在家裝／帶到現場），一畫面看完 */
+.slide[data-title='電腦準備'] .eyebrow {
+  margin-bottom: 10px;
+}
+
+.slide[data-title='電腦準備'] > h2 {
+  margin-bottom: 0.4em;
+}
+
+.slide[data-title='電腦準備'] .prep-grid {
+  margin-block: 8px;
+}
+
+.slide[data-title='電腦準備'] .prep-grid .card {
+  padding: 18px 20px;
+}
+
+.slide[data-title='電腦準備'] .prep-grid h3 {
+  margin-bottom: 0.45em;
+}
+
+.slide[data-title='電腦準備'] .prep-grid li {
+  margin-block: 0.28em;
+}
+
+.slide[data-title='電腦準備'] .callout {
+  margin-block: 10px;
+  padding-block: 12px;
+}
+
+/* 拆成一點一件事後點數變多的幾張：收緊間距，盡量一畫面看完 */
+.slide[data-title='裝不起來怎麼辦'] .eyebrow,
+.slide[data-title='守則三：資料分三級'] .eyebrow,
+.slide[data-title='資安檢查清單'] .eyebrow,
+.slide[data-title='一起做：小遊戲或工作小工具'] .eyebrow {
+  margin-bottom: 10px;
+}
+
+.slide[data-title='裝不起來怎麼辦'] > h2,
+.slide[data-title='守則三：資料分三級'] > h2,
+.slide[data-title='資安檢查清單'] > h2,
+.slide[data-title='一起做：小遊戲或工作小工具'] > h2 {
+  margin-bottom: 0.4em;
+}
+
+.slide[data-title='裝不起來怎麼辦'] .step-list li,
+.slide[data-title='守則三：資料分三級'] .step-list li,
+.slide[data-title='資安檢查清單'] .step-list li,
+.slide[data-title='一起做：小遊戲或工作小工具'] .step-list li {
+  padding-block: 2px;
+}
+
+.slide[data-title='一起做：小遊戲或工作小工具'] pre.cmd {
+  margin-block: 6px;
+  padding-block: 10px;
+}
+
+.slide[data-title='一起做：小遊戲或工作小工具'] > p {
+  margin-block: 8px;
+}
+
 /* 課後問卷：保留 QR Code 的白底，桌面投影時整頁可見 */
 .slide[data-title='課後問卷'] {
   padding-block: 8px;
@@ -509,6 +573,74 @@ kbd {
 
 .card h3 {
   color: var(--accent);
+}
+
+.card ul {
+  margin: 0;
+}
+
+/* 梗圖頁：左邊兩張圖、右邊講解，圖高固定讓整頁一畫面看完 */
+.meme-layout {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 32px;
+  align-items: center;
+}
+
+.meme-figures {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.meme-figures figure {
+  margin: 0;
+  text-align: center;
+}
+
+.meme-figures img {
+  display: block;
+  height: min(44vh, 380px);
+  width: auto;
+  max-width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+.meme-figures figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+/* 梗圖頁收緊：標題、圖、講解一畫面看完 */
+.slide[data-title='Claude 從來沒有弱過'] .eyebrow {
+  margin-bottom: 10px;
+}
+
+.slide[data-title='Claude 從來沒有弱過'] > h2 {
+  margin-bottom: 0.35em;
+}
+
+.slide[data-title='Claude 從來沒有弱過'] .step-list {
+  margin: 0;
+  font-size: 0.94em;
+}
+
+.slide[data-title='Claude 從來沒有弱過'] .step-list li {
+  padding-block: 2px;
+}
+
+@media (max-width: 900px) {
+  .meme-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .meme-figures img {
+    height: auto;
+    max-height: 46vh;
+  }
 }
 
 .card-grid {
@@ -1205,8 +1337,8 @@ pre.cmd code {
   --ink: #2a2724;
   --muted: #6f6a61;
   --border: #e3ddd1;
-  --accent: #1f7360;
-  --accent-soft: #e2f0e8;
+  --accent: #c2510a;
+  --accent-soft: #ffe7cf;
   --warn-ink: #b0610a;
   --surface: #fffefa;
   color: var(--ink);

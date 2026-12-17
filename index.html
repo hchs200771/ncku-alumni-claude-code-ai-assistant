@@ -40,6 +40,17 @@
     </header>
     <main id="deck" aria-label="課程投影片">
       <section class="chapter" id="prep" data-title="上課前要準備">
+        <section class="slide" data-title="怎麼使用這份投影片">
+          <p class="eyebrow">00 · 上課前要準備</p>
+          <h2>怎麼使用這份投影片</h2>
+          <p class="lead">課前準備就從這份投影片開始。先花 30 秒學會操作，下一張就開始準備。</p>
+          <ol class="step-list">
+            <li>上下方向鍵：切換同一章的投影片。</li>
+            <li>左右方向鍵：切換章節。</li>
+            <li>Esc：開啟或關閉章節總覽。</li>
+            <li>手機：上下滑動切換投影片。</li>
+          </ol>
+        </section>
         <section class="slide why-slide" data-title="為什麼要做這件事：上課前準備">
           <p class="eyebrow">00 · 上課前要準備 · ⏱ 課前完成</p>
           <h2>為什麼要做這件事情？</h2>
@@ -57,51 +68,78 @@
           </p>
           <p class="note">免費的 claude.ai 帳號不能用 Claude Code。你平常在 claude.ai 聊天用的帳號，升級後就能直接用，不用另外註冊。</p>
           <ol class="step-list">
-            <li>打開訂閱頁 <a href="https://claude.ai/upgrade" target="_blank" rel="noopener">claude.ai/upgrade</a> 並登入（也可以從 <a href="https://claude.ai">claude.ai</a> 左下角你的名字 → 設定（Settings）→ 帳單（Billing）進去）。</li>
-            <li>選 Pro，綁定信用卡完成付款。</li>
+            <li>打開訂閱頁 <a href="https://claude.ai/upgrade" target="_blank" rel="noopener">claude.ai/upgrade</a> 並登入。</li>
+            <li>也可以從 <a href="https://claude.ai">claude.ai</a> 左下角你的名字 → 設定（Settings）→ 帳單（Billing）進去。</li>
+            <li>選 Pro。</li>
+            <li>綁定信用卡，完成付款。</li>
           </ol>
         </section>
         <section class="slide" data-title="要先準備好的帳號">
           <p class="eyebrow">00 · 上課前要準備</p>
           <h2>要先準備好的帳號</h2>
           <ol class="step-list">
-            <li>Claude：能登入、有 Pro 以上訂閱的帳號（見上一張）。</li>
-            <li>信箱：登入時可能會寄驗證碼，手機要能打開這個信箱。</li>
-            <li><strong>Gmail（必備）</strong>：之後串接 Google Calendar、讓 AI 幫你整理信件都會用到。請先確認能登入，記得帳號密碼，手機也要能打開。</li>
+            <li>Claude 帳號能登入。</li>
+            <li>Claude 帳號有 Pro 以上訂閱（見上一張）。</li>
+            <li>信箱：登入時可能會寄驗證碼。</li>
+            <li>手機要能打開這個信箱。</li>
+            <li><strong>Gmail（必備）</strong>：之後串接 Google Calendar 會用到。</li>
+            <li>Gmail 也會用來讓 AI 幫你整理信件。</li>
+            <li>請先確認 Gmail 能登入。</li>
+            <li>記得 Gmail 的帳號密碼。</li>
+            <li>手機也要能打開 Gmail。</li>
           </ol>
         </section>
         <section class="slide" data-title="電腦準備">
           <p class="eyebrow">00 · 上課前要準備</p>
           <h2>電腦準備</h2>
-          <ol class="step-list">
-            <li>Windows 10（1809 以上）或 Windows 11；Mac 要 macOS 13 以上。記憶體 4GB 以上。</li>
-            <li><strong>先在家裝好 VS Code</strong>：照第 03 章「下載 VS Code」「安裝時要勾的選項」兩張做，大約 10 分鐘。</li>
-            <li>Claude Code 安裝是第一個小時的課程內容，課堂上會帶著裝。能先在家試裝好最好（第 04 章前四張）；裝不起來也沒關係，不用先完成，現場一起處理。</li>
-            <li>帶充電器。知道這台電腦的管理員密碼，安裝時可能跳出權限確認。</li>
-            <li>公司電腦可能不能自己裝軟體，請先問公司的 IT。</li>
-          </ol>
-          <p class="callout">全班同時下載，現場網路會很慢。在家先裝好，上課才不會卡在等下載。</p>
-          <p class="note">指令框上方可以切換 Windows、macOS，整份投影片會一起換。</p>
+          <div class="card-grid prep-grid">
+            <article class="card">
+              <h3>系統需求</h3>
+              <ul>
+                <li>Windows 10（1809 以上）或 Windows 11。</li>
+                <li>Mac 要 macOS 13 以上。</li>
+                <li>記憶體 4GB 以上。</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>先在家裝</h3>
+              <ul>
+                <li><strong>VS Code 先裝好</strong>：照第 03 章「下載 VS Code」「安裝時要勾的選項」兩張做。</li>
+                <li>大約 10 分鐘。</li>
+                <li>Claude Code 課堂上會帶著裝。</li>
+                <li>能先在家試裝最好（第 04 章前四張）。</li>
+                <li>裝不起來也沒關係，現場一起處理。</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>帶到現場</h3>
+              <ul>
+                <li>充電器。</li>
+                <li>知道這台電腦的管理員密碼。</li>
+                <li>安裝時可能跳出權限確認。</li>
+                <li>屆時要輸入管理員密碼。</li>
+                <li>公司電腦先問 IT 能不能裝軟體。</li>
+              </ul>
+            </article>
+          </div>
+          <p class="callout">在家先裝好，上課才不會卡在等下載。</p>
         </section>
         <section class="slide" data-title="帶一個你的工作痛點來">
           <p class="eyebrow">00 · 上課前要準備</p>
           <h2>帶一個你的工作痛點來</h2>
           <p class="lead">寫下一件「每週最花時間、又一直重複」的事，課前把它回覆在 LINE 群組，講師會挑幾個現場示範拆解。最後一章會拿它來練習。</p>
+          <p class="tag">例如</p>
           <div class="card-grid">
             <article class="card">
-              <h3>例如</h3>
               <p>每週一整理上週的業績數字，做成表給老闆。</p>
             </article>
             <article class="card">
-              <h3>例如</h3>
               <p>每天早上把十幾個網站的產業新聞看一遍。</p>
             </article>
             <article class="card">
-              <h3>例如</h3>
               <p>開完會要花一小時整理會議紀錄、追待辦。</p>
             </article>
             <article class="card">
-              <h3>例如</h3>
               <p>一堆 PDF、Word 檔要改檔名、分資料夾、做摘要。</p>
             </article>
           </div>
@@ -188,13 +226,11 @@
           </div>
           <p class="note">課堂上講師示範、課後再自己做：每天自動排程、草擬回信、Gmail 連接、網站上線（Vercel）。投影片都有完整步驟。</p>
         </section>
-        <section class="slide" data-title="怎麼使用這份投影片">
+        <section class="slide" data-title="指令框怎麼用">
           <p class="eyebrow">01 · 第一堂課</p>
-          <h2>怎麼使用這份投影片</h2>
+          <h2>指令框怎麼用</h2>
+          <p class="lead">方向鍵和總覽課前講過了。這裡只講上課實作時，指令框要怎麼用。</p>
           <ol class="step-list">
-            <li>左右方向鍵切章節；上下方向鍵切投影片。</li>
-            <li>Space / PageDown 往下看；PageUp 往回看。Home / End 到第一張 / 最後一張。</li>
-            <li>Esc 開啟或關閉總覽。手機可以滑動；內容太長就往下捲。</li>
             <li>Mac 使用者：在任何一個指令框上方點一次「macOS」，整份投影片都會換成 Mac 版。</li>
             <li>沒有分頁的指令和說法，Windows、Mac 都一樣，直接複製就好。</li>
             <li>每個指令框右上角都有複製按鈕。直接點它，不用自己選取文字。</li>
@@ -237,17 +273,53 @@
           </div>
           <p class="note">學會的方法不綁 Claude：交代清楚、先看計畫、檢查成果，換成其他 AI 一樣適用。</p>
         </section>
+        <section class="slide" data-title="Claude 從來沒有弱過">
+          <p class="eyebrow">02 · 從聊天到 AI Agent</p>
+          <h2>Claude 從來沒有弱過</h2>
+          <div class="meme-layout">
+            <div class="meme-figures">
+              <figure>
+                <img src="img/meme/ai-race-year.png" alt="哈利說的貼文截圖：過去一年的 AI 競賽體感，各家公司在 2025 年底到 2026 年底輪流被評為贏定了、要加油或沒救了，Anthropic 從要加油走到贏定了">
+                <figcaption>過去一年的 AI 競賽體感（哈利說）</figcaption>
+              </figure>
+              <figure>
+                <img src="img/meme/memory-dragon.jpg" alt="三頭龍梗圖：標題是 AI 的記憶功能，ChatGPT 和 Claude 的龍頭兇猛，Gemini 的龍頭睜大眼睛吐舌頭，顯得可愛">
+                <figcaption>AI 的記憶功能：Gemini 被畫成「可愛龍」</figcaption>
+              </figure>
+            </div>
+            <ul class="step-list">
+              <li>LMSYS（Chatbot Arena，現在叫 Arena）是使用者盲測投票的模型排行榜。</li>
+              <li>這一整年看下來，Claude 幾乎一直站在第一梯隊。</li>
+              <li>寫程式和 Agent 這類榜單，Claude 經常排在最前面。</li>
+              <li>第一張講的是體感：各家輪流被看衰，Anthropic 後來一路「贏定了」。</li>
+              <li>第二張是開 Gemini 記憶功能的玩笑，所以大家叫它「可愛龍」。</li>
+              <li>Gemini 現在其實也很強，這只是玩笑。</li>
+              <li>重點不是誰永遠第一，而是 Claude 一直穩定在前段班。</li>
+            </ul>
+          </div>
+        </section>
         <section class="slide" data-title="聊天 vs Agent">
           <p class="eyebrow">02 · 從聊天到 AI Agent</p>
           <h2>聊天 vs Agent</h2>
           <div class="card-grid">
             <article class="card">
               <h3>💬 聊天模式（你熟悉的）</h3>
-              <p>給你答案和建議。結果要自己複製、貼上、存檔。看不到你電腦裡的檔案。每次都要從頭講一遍。</p>
+              <ul>
+                <li>給你答案和建議。</li>
+                <li>結果要自己複製、貼上、存檔。</li>
+                <li>看不到你電腦裡的檔案。</li>
+                <li>每次都要從頭講一遍。</li>
+              </ul>
             </article>
             <article class="card">
               <h3>🤖 AI Agent（今天要學的）</h3>
-              <p>自己上網查、讀你資料夾裡的檔案、把結果寫成檔案存好。動手前先問你。還能排程，每天自動跑。</p>
+              <ul>
+                <li>自己上網查資料。</li>
+                <li>讀你資料夾裡的檔案。</li>
+                <li>把結果寫成檔案存好。</li>
+                <li>動手前先問你。</li>
+                <li>還能排程，每天自動跑。</li>
+              </ul>
             </article>
           </div>
           <p class="lead">今天用的 Agent 叫 <strong>Claude Code</strong>：跟你平常聊天的 Claude 是同一個 AI，只是多了「手」。</p>
@@ -343,7 +415,7 @@
           <p>VS Code（Visual Studio Code）是微軟出的免費軟體。</p>
           <ol class="step-list">
             <li>打開瀏覽器，到 <a href="https://code.visualstudio.com/">code.visualstudio.com</a>。</li>
-            <li>按藍色的下載按鈕。網站會自動選好你的系統。</li>
+            <li>按藍色的下載按鈕（網站會自動選好你的系統）。</li>
             <li>在檔案總管（Mac：Finder）到「下載」資料夾，雙擊剛下載的檔案。</li>
           </ol>
           <div class="tabs">
@@ -368,7 +440,7 @@
           <ol class="step-list">
             <li>將「以 Code 開啟」動作加入 Windows 檔案總管檔案的操作功能表。</li>
             <li>將「以 Code 開啟」動作加入 Windows 檔案總管目錄的操作功能表。</li>
-            <li>加入 PATH（重新啟動後生效）。這個最重要，預設已經勾好。</li>
+            <li>加入 PATH（最重要，預設已經勾好；重新啟動後生效）。</li>
           </ol>
           <p class="note">Windows 的前兩個讓你在資料夾上按右鍵，就能用 VS Code 打開。最後勾「啟動 Visual Studio Code」，按完成。Mac 不用勾這些，從「應用程式」打開 Visual Studio Code 就好。</p>
         </section>
@@ -680,9 +752,11 @@ Installing Claude Code native build latest...</code></pre>
           <h2>還是裝不起來？先跟上課程</h2>
           <p>不要一個人卡在安裝。先用下面的方法跟上，裝的事交給助教：</p>
           <ol class="step-list">
-            <li><strong>舉手</strong>：助教會來看。等的時候不用一直重試。</li>
+            <li><strong>舉手</strong>：助教會來看。</li>
+            <li>等的時候不用一直重試。</li>
             <li><strong>跟旁邊的人一組</strong>：看他的畫面、一起想要交代什麼，學的是方法，不是誰在打字。</li>
-            <li><strong>先用網頁版</strong>：打開 <a href="https://claude.ai">claude.ai</a>，把投影片上的說法貼進對話框，也能看到 AI 怎麼回答。第 08 章的 Artifact 用網頁版就能做。</li>
+            <li><strong>先用網頁版</strong>：打開 <a href="https://claude.ai">claude.ai</a>，把投影片上的說法貼進對話框，也能看到 AI 怎麼回答。</li>
+            <li>第 08 章的 Artifact 用網頁版就能做。</li>
             <li><strong>休息時間處理</strong>：兩次休息，助教會優先幫還沒裝好的人。</li>
           </ol>
           <p class="note">公司電腦被擋住不能裝：今天先用網頁版跟著做，回家用自己的電腦裝。</p>
@@ -695,8 +769,8 @@ Installing Claude Code native build latest...</code></pre>
           <ol class="step-list">
             <li>選喜歡的外觀主題，用上下方向鍵選，Enter 確認。</li>
             <li>選登入方式：選 Claude 帳號（Claude account with subscription），不是 Console。</li>
-            <li>瀏覽器會自動打開 Claude 的授權頁。還沒登入就先登入有訂閱的帳號。</li>
-            <li>頁面列出 Claude Code 會用到的權限。拉到最下面，按「授權」。</li>
+            <li>瀏覽器會自動打開 Claude 的授權頁（還沒登入就先登入有訂閱的帳號）。</li>
+            <li>拉到授權頁最下面，按「授權」。</li>
             <li>回到 VS Code 的終端機，看到登入成功，按 Enter 繼續。</li>
             <li>問是否信任這個資料夾（trust this folder）：自己的資料夾選 Yes。</li>
           </ol>
@@ -718,7 +792,8 @@ Installing Claude Code native build latest...</code></pre>
           <ol class="step-list">
             <li>按終端機面板右上角的「+」，開第二個終端機。</li>
             <li>面板右邊的清單可以切換：一個跑 Claude，一個打指令。</li>
-            <li>看到 PS C:\…&gt;（Windows）或 …%（Mac）：這是終端機提示。看到 Claude 的輸入框：這是 Claude Code。</li>
+            <li>看到 PS C:\…&gt;（Windows）或 …%（Mac）：這是終端機提示。</li>
+            <li>看到 Claude 的輸入框：這是 Claude Code。</li>
           </ol>
           <p class="note">要離開 Claude Code：輸入 /exit，或連按兩次 Ctrl+C（Mac 也一樣）。</p>
         </section>
@@ -956,7 +1031,8 @@ Installing Claude Code native build latest...</code></pre>
           </div>
           <ol class="step-list">
             <li>個人帳號：claude.ai 的設定（Settings）→ 隱私（Privacy），可以關掉「Help improve Claude」（協助改善 Claude），之後的新對話就不會拿去訓練模型。</li>
-            <li>公司用：Team / Enterprise 方案預設不拿資料訓練，也有管理功能。用之前先問公司的 IT 或法務。</li>
+            <li>公司用：Team / Enterprise 方案預設不拿資料訓練，也有管理功能。</li>
+            <li>用之前先問公司的 IT 或法務。</li>
           </ol>
         </section>
         <section class="slide" data-title="守則四：小心內容裡的指令">
@@ -988,7 +1064,8 @@ Installing Claude Code native build latest...</code></pre>
           <h2>出事了怎麼辦？</h2>
           <ol class="step-list">
             <li><strong>先停</strong>：按 Esc，叫它馬上停下來。</li>
-            <li><strong>復原檔案</strong>：空白輸入列連按兩次 Esc（rewind），回到出事之前。它用指令刪掉的檔案不一定救得回來，這時從備份拿。</li>
+            <li><strong>復原檔案</strong>：空白輸入列連按兩次 Esc（rewind），回到出事之前。</li>
+            <li>它用指令刪掉的檔案不一定救得回來，這時從備份拿。</li>
             <li><strong>換密碼</strong>：密碼或金鑰貼出去了，立刻到那個網站改密碼、作廢金鑰。</li>
             <li><strong>斷開連接</strong>：懷疑連接器被亂用，先中斷連接再查。</li>
             <li><strong>通報</strong>：牽涉公司或客戶資料，馬上告訴主管或 IT，不要自己默默處理。</li>
@@ -1000,8 +1077,10 @@ Installing Claude Code native build latest...</code></pre>
           <ol class="step-list">
             <li>我在專用資料夾裡打開 claude，不是整個桌面或文件。</li>
             <li>要處理的檔案已經複製一份，正本有備份。</li>
-            <li>資料裡沒有密碼、金鑰、身分證號；客戶資料已經去識別化。</li>
-            <li>輸入框下方沒有顯示 accept edits、auto 等模式名稱，也就是「每件事都先問」；有的話按 Shift+Tab 切回來。</li>
+            <li>資料裡沒有密碼、金鑰、身分證號。</li>
+            <li>客戶資料已經去識別化。</li>
+            <li>輸入框下方沒有顯示 accept edits、auto 等模式名稱，也就是「每件事都先問」。</li>
+            <li>有顯示模式名稱的話，按 Shift+Tab 切回來。</li>
             <li>它要刪檔、寄信、上傳、安裝時，我會先按 No 問清楚。</li>
             <li>讀網頁或信件的工作，我只讓它整理，不讓它動手。</li>
             <li>重要的數字、日期、人名，我會自己對照原始來源。</li>
@@ -1218,7 +1297,8 @@ claude -p &quot;依照 情報需求.md 產生今天的情報，存到 報告 資
             <pre class="cmd"><code>先把「銷售資料」資料夾裡的三份 CSV 合併成「銷售總表.csv」，統一欄位名稱，告訴我哪些欄位改了名字。再算出每個月、每位業務、每家分店、每種產品的業績。做一份可以用瀏覽器打開的「報表.html」，要有長條圖，最上面寫三句重點結論。不要用需要安裝的工具。做完幫我用瀏覽器打開。</code></pre>
           </div>
           <ol class="step-list">
-            <li>.csv 是用逗號分隔的表格檔，Excel 可以直接打開。Excel 檔另存成 .csv 就能交給 AI 合併。</li>
+            <li>.csv 是用逗號分隔的表格檔，Excel 可以直接打開。</li>
+            <li>Excel 檔另存成 .csv，就能交給 AI 合併。</li>
             <li>.html 是網頁檔，在檔案總管（Mac：Finder）雙擊就會用瀏覽器打開，可以寄給同事。</li>
           </ol>
           <p class="note">追問看看：「哪家分店 11 月掉最多？可能是什麼原因？」它會回頭查資料回答你。</p>
@@ -1281,7 +1361,7 @@ claude -p &quot;依照 情報需求.md 產生今天的情報，存到 報告 資
           <ol class="step-list">
             <li>瀏覽器打開 <a href="https://claude.ai">claude.ai</a>，開一個新對話。</li>
             <li>複製下面的範本貼上，把＿＿換成你的資料，按 Enter。</li>
-            <li>右邊會出現你的自介頁。想改就直接說，例如「照片區改成圓形」「顏色再亮一點」。</li>
+            <li>右邊會出現你的自介頁，想改就直接說（例如「照片區改成圓形」「顏色再亮一點」）。</li>
           </ol>
           <div class="prompt-card">
             <pre class="cmd"><code>幫我做一個自我介紹的網頁。
@@ -1307,9 +1387,11 @@ claude -p &quot;依照 情報需求.md 產生今天的情報，存到 報告 資
             <pre class="cmd"><code>做一個報價試算器：可以新增多個品項，每個品項輸入名稱、單價、數量、折扣（%），自動算出小計、營業稅 5%、總金額。最下面有「複製報價明細」按鈕，可以貼到 Email。字要大，手機也好用。</code></pre>
           </div>
           <ol class="step-list">
-            <li>做好先自己試用。想加什麼就說，例如「加上計分板」「加一欄備註」。</li>
-            <li>按 Artifact 右上角的 Share（分享）或 Publish（發布），複製連結。發布後，任何拿到連結的人都看得到，自介頁發布前再檢查一次內容。</li>
-            <li>把連結貼到課程群組，點別人的連結試用看看。自介頁也用同樣方法分享。</li>
+            <li>做好先自己試用，想加什麼就直接說（例如「加上計分板」「加一欄備註」）。</li>
+            <li>按 Artifact 右上角的 Share（分享）或 Publish（發布），複製連結。</li>
+            <li>發布前再檢查一次內容：任何拿到連結的人都看得到。</li>
+            <li>把連結貼到課程群組，點別人的連結試用看看。</li>
+            <li>自介頁也用同樣方法分享。</li>
           </ol>
           <p class="note">公司的 Team / Enterprise 帳號，可能只能分享給同公司的人，這是公司管理員的設定。</p>
         </section>
@@ -1832,6 +1914,37 @@ claude -p &quot;依照 情報需求.md 產生今天的情報，存到 報告 資
           <h1>從「會問 AI」，進化到「會讓 AI 做事」</h1>
           <p class="lead">今天你已經有了三個 AI 助理。回家挑一件每週重複的工作，交給它試試看。</p>
           <p class="note">歡迎加入 LINE 群組（請掃描現場 QR code），一起交流 AI 應用、掌握後續課程資訊。</p>
+        </section>
+        <section class="slide" data-title="進階課程：下一步可以做什麼">
+          <p class="eyebrow">10 · 小抄與資源</p>
+          <h2>進階課程：下一步可以做什麼？</h2>
+          <p>今天是入門，先學會交代、檢查、讓 AI 做事。進階課程，我們就拿真實專案來練：</p>
+          <div class="card-grid">
+            <article class="card">
+              <h3>🛒 電商網站</h3>
+              <ul>
+                <li>用前後端分離的方式做。</li>
+                <li>商品、購物車、訂單、付款，一件一件串起來。</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>🎮 自己的遊戲</h3>
+              <ul>
+                <li>從今天的小遊戲升級。</li>
+                <li>加上關卡、計分、排行榜。</li>
+                <li>甚至做成可以連線對戰的遊戲。</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>📈 投資工具</h3>
+              <ul>
+                <li>做一個像玩股網那樣的網站。</li>
+                <li>抓資料、算指標、畫圖表。</li>
+                <li>打造自己的選股工具。</li>
+              </ul>
+            </article>
+          </div>
+          <p class="callout">想先學哪一個？在下一張的課後問卷裡告訴我。</p>
         </section>
         <section class="slide" data-title="課後問卷">
           <p class="eyebrow">10 · 小抄與資源</p>
