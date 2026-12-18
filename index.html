@@ -104,7 +104,7 @@
             <article class="card">
               <h3>先在家裝</h3>
               <ul>
-                <li><strong>VS Code 先裝好</strong>：照第 04 章「下載 VS Code」「安裝時要勾的選項」兩張做。</li>
+                <li><strong>VS Code 先裝好</strong>：照第 04 章「下載 VS Code」到「換成中文 2」四張做。</li>
                 <li>大約 10 分鐘。</li>
                 <li>Claude Code 課堂上會帶著裝。</li>
                 <li>能先在家試裝最好（第 05 章前四張）。</li>
@@ -268,7 +268,7 @@
           <h2>為什麼我需要學這個？</h2>
           <div class="qa">
             <p class="qa-q"><span class="qa-tag">問</span>聊天 AI 和 AI Agent 聽起來差不多，到底差在哪？</p>
-            <p class="qa-a"><span class="qa-tag">答</span>差在「誰動手」。聊天 AI 像很聰明的顧問，講完就換你去做；AI Agent 像助理，你交代一件事，它自己查、自己做、做完交給你檢查。搞懂這個差別，你才知道哪些工作可以整件交出去。</p>
+            <p class="qa-a"><span class="qa-tag">答</span>差在「誰動手」。聊天 AI 像很聰明的顧問，講完就換你去做；AI Agent 像剛報到的天才新人，你交代一件事，它自己查、自己做、做完交給你檢查。搞懂這個差別，你才知道哪些工作可以整件交出去。</p>
           </div>
           <p class="why-goal">學完這章，你可以：知道今天為什麼用 Claude，分辨什麼時候用聊天模式、什麼時候讓 Agent 動手，也知道哪些東西不要交給 AI。</p>
         </section>
@@ -456,17 +456,17 @@
           </div>
           <p class="note">好用的交辦存成檔案，就是 Agent 的「工作手冊」（Skill）：下次一句話，它就照同樣的標準做。</p>
         </section>
-        <section class="slide" data-title="你是主管，AI 是助理">
+        <section class="slide" data-title="你是主管，AI 是天才新人">
           <p class="eyebrow">03 · 從聊天到 AI Agent</p>
-          <h2>你是主管，AI 是助理</h2>
-          <p class="lead">帶新進助理的方法，用在 AI 身上一樣有效。</p>
+          <h2>你是主管，AI 是天才新人</h2>
+          <p class="lead">很聰明，但第一天上班，什麼都不知道。</p>
           <ol class="step-list">
             <li><strong>交代清楚</strong>：要什麼、給誰看、做到什麼程度。</li>
             <li><strong>先看計畫</strong>：請它先說要怎麼做，你點頭了再動手。</li>
             <li><strong>檢查成果</strong>：重要數字、日期、人名，自己再看一眼。</li>
             <li><strong>把要求寫下來</strong>：滿意的做法存成檔案，下次照做，不用重講。</li>
           </ol>
-          <p class="note">AI 做錯不是壞事，跟新同事一樣：說清楚哪裡不對，請它改。</p>
+          <p class="note">AI 做錯不是壞事，說清楚哪裡不對，請它改。要求寫得越多，它越像你的專屬助理。</p>
         </section>
         <section class="slide" data-title="為什麼選 Claude">
           <p class="eyebrow">03 · 從聊天到 AI Agent</p>
@@ -537,45 +537,41 @@
           </div>
           <p class="why-goal">學完這章，你可以：打開自己的工作資料夾，並在 VS Code 裡打開終端機。</p>
         </section>
-        <section class="slide" data-title="下載 VS Code">
+        <section class="slide slide-dense" data-title="下載 VS Code">
           <p class="eyebrow">04 · VS Code 安裝與介紹</p>
           <h2 class="title-with-logo">下載 VS Code<img class="title-logo title-logo--badge" src="img/logo/vscode.png" alt="Visual Studio Code 標誌" /></h2>
-          <p>VS Code（Visual Studio Code）是微軟出的免費軟體。</p>
           <ol class="step-list">
-            <li>打開瀏覽器，到 <a href="https://code.visualstudio.com/">code.visualstudio.com</a>。</li>
-            <li>按藍色的下載按鈕（網站會自動選好你的系統）。</li>
-            <li>在檔案總管（Mac：Finder）到「下載」資料夾，雙擊剛下載的檔案。</li>
+            <li>VS Code 是微軟出的免費軟體。打開瀏覽器，到官網 <a href="https://code.visualstudio.com/">code.visualstudio.com</a>（其他下載站可能夾帶廣告軟體）。</li>
+            <li>按藍色的下載按鈕，網站會自動選好你的系統。</li>
+            <li>到「下載」資料夾，照你的電腦做：</li>
           </ol>
-          <div class="tabs">
-            <div class="tab-buttons" aria-label="選擇作業系統">
-              <button type="button" data-tab="vscode-install-0" data-os="win">Windows</button>
-              <button type="button" data-tab="vscode-install-1" data-os="mac">macOS</button>
-            </div>
-            <div class="tab-panel" id="vscode-install-0">
-              <p>檔名像 VSCodeUserSetup-x64-….exe。這是 User Installer，不用管理員權限。</p>
-            </div>
-            <div class="tab-panel" id="vscode-install-1" hidden>
-              <p>下載的是 .zip。解開後，把 Visual Studio Code 拖進「應用程式」資料夾。</p>
-            </div>
+          <div class="os-compare">
+            <article class="card os-card">
+              <h3>🪟 Windows</h3>
+              <p>雙擊 <code>VSCodeUserSetup-….exe</code> 安裝，不用管理員權限。</p>
+            </article>
+            <article class="card os-card">
+              <h3>🍎 Mac</h3>
+              <p>雙擊 <code>.zip</code> 解壓縮，把 Visual Studio Code 拖進「應用程式」。</p>
+            </article>
           </div>
-          <p class="note">只從官網下載。搜尋結果裡的其他下載站可能夾帶廣告軟體。</p>
-          <p class="callout">這張和下一張是課前作業。已經裝好的人，直接跳到「換成中文 1」。</p>
+          <p class="callout">課前作業：這張到「換成中文 2」，請在家先做好。</p>
         </section>
         <section class="slide" data-title="安裝時要勾的選項">
           <p class="eyebrow">04 · VS Code 安裝與介紹</p>
           <h2>安裝時要勾的選項</h2>
-          <p>Windows：一路按「下一步」。到「選取其他工作」這頁，確認下面都有勾：</p>
+          <p><strong>如果是用 Windows</strong>：一路按「下一步」。到「選取其他工作」這頁，確認下面都有勾：</p>
           <ol class="step-list">
-            <li>將「以 Code 開啟」動作加入 Windows 檔案總管檔案的操作功能表。</li>
-            <li>將「以 Code 開啟」動作加入 Windows 檔案總管目錄的操作功能表。</li>
+            <li>兩個「將『以 Code 開啟』動作加入…」都勾（一個是檔案、一個是資料夾）。勾了之後，在資料夾上按右鍵就能用 VS Code 打開。</li>
             <li>加入 PATH（最重要，預設已經勾好；重新啟動後生效）。</li>
+            <li>最後一頁勾「啟動 Visual Studio Code」，按「完成」。</li>
           </ol>
-          <p class="note">Windows 的前兩個讓你在資料夾上按右鍵，就能用 VS Code 打開。最後勾「啟動 Visual Studio Code」，按完成。Mac 不用勾這些，從「應用程式」打開 Visual Studio Code 就好。</p>
+          <p><strong>如果是用 Mac</strong>：不用勾這些，從「應用程式」打開 Visual Studio Code 就好。</p>
         </section>
         <section class="slide" data-title="第一次打開：換成中文">
           <p class="eyebrow">04 · VS Code 安裝與介紹</p>
           <h2>換成中文 1：找到繁體中文語言套件</h2>
-          <p>右下角如果跳出「安裝語言套件」的提示，直接按安裝，跳到下一張。沒看到的話：</p>
+          <p>右下角如果跳出「安裝語言套件」的提示，直接按安裝，跳到下一張。</p>
           <div class="shot-side">
             <figure class="shot">
               <div class="shot-frame">
@@ -584,13 +580,16 @@
                 <span class="shot-mark" data-color="2" style="left:1.5%;top:71%;width:96%;height:27.6%" aria-hidden="true"><b>2</b></span>
               </div>
             </figure>
-            <ol class="step-list shot-legend">
+            <div>
+              <p class="shot-legend-lead">沒看到「安裝語言套件」提示的話：</p>
+              <ol class="step-list shot-legend">
               <li>按 Ctrl+Shift+X（Mac：Cmd+Shift+X）打開延伸模組，在搜尋框輸入 chinese。</li>
               <li>找寫著「中文(繁體)」的那一個，按右邊的 <strong>Install</strong>（安裝）。上面那個是簡體，不要按錯。</li>
-            </ol>
+              </ol>
+            </div>
           </div>
         </section>
-        <section class="slide" data-title="換成中文：信任並重新啟動">
+        <section class="slide slide-dense" data-title="換成中文：信任並重新啟動">
           <p class="eyebrow">04 · VS Code 安裝與介紹</p>
           <h2>換成中文 2：信任發行者，重新啟動</h2>
           <div class="shot-side shot-side-narrow">
@@ -632,8 +631,8 @@
         <section class="slide" data-title="VS Code 畫面的五個區塊">
           <p class="eyebrow">04 · VS Code 安裝與介紹</p>
           <h2>VS Code 畫面的五個區塊</h2>
-          <figure class="shot shot-vscode">
-            <div class="shot-annotated">
+          <div class="shot-side shot-side-wide">
+            <figure class="shot shot-vscode">
               <div class="shot-frame">
                 <img src="img/vscode/vscode-ui.png" alt="VS Code 英文介面的五個主要區塊" width="1897" height="1196" loading="lazy" />
                 <span class="shot-mark" data-color="1" style="left:0%;top:4.2%;width:3.2%;height:92.3%" aria-hidden="true"><b>1</b></span>
@@ -642,97 +641,65 @@
                 <span class="shot-mark" data-color="4" style="left:27.4%;top:59.6%;width:72.5%;height:36.5%" aria-hidden="true"><b>4</b></span>
                 <span class="shot-mark" data-color="5" style="left:0%;top:96.6%;width:100%;height:3.4%" aria-hidden="true"><b>5</b></span>
               </div>
-              <svg class="shot-callouts" viewBox="0 0 1200 720" aria-hidden="true" focusable="false">
-                <defs>
-                  <marker id="shot-arrow-1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="var(--shot-1)" /></marker>
-                  <marker id="shot-arrow-2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="var(--shot-2)" /></marker>
-                  <marker id="shot-arrow-3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="var(--shot-3)" /></marker>
-                  <marker id="shot-arrow-4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="var(--shot-4)" /></marker>
-                  <marker id="shot-arrow-5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="var(--shot-5)" /></marker>
-                </defs>
-                <g data-color="1">
-                  <path class="shot-arrow" d="M 155 151 H 180 V 290 H 213" marker-end="url(#shot-arrow-1)" />
-                  <rect x="0" y="115" width="155" height="70" rx="10" />
-                  <text x="12" y="142"><tspan x="12" dy="0">① 活動列</tspan><tspan x="12" dy="25">切換功能</tspan></text>
-                </g>
-                <g data-color="2">
-                  <path class="shot-arrow" d="M 175 380 H 190 V 440 H 320" marker-end="url(#shot-arrow-2)" />
-                  <rect x="0" y="344" width="175" height="70" rx="10" />
-                  <text x="12" y="371"><tspan x="12" dy="0">② 側邊欄</tspan><tspan x="12" dy="25">看所有檔案</tspan></text>
-                </g>
-                <g data-color="3">
-                  <path class="shot-arrow" d="M 1020 151 H 970 V 210 H 820" marker-end="url(#shot-arrow-3)" />
-                  <rect x="1020" y="115" width="180" height="70" rx="10" />
-                  <text x="1032" y="142"><tspan x="1032" dy="0">③ 編輯區</tspan><tspan x="1032" dy="25">看檔案內容</tspan></text>
-                </g>
-                <g data-color="4">
-                  <path class="shot-arrow" d="M 1020 410 H 970 V 450 H 820" marker-end="url(#shot-arrow-4)" />
-                  <rect x="1020" y="374" width="180" height="92" rx="10" />
-                  <text x="1032" y="401"><tspan x="1032" dy="0">④ 終端機</tspan><tspan x="1032" dy="25">跟 AI 說話</tspan><tspan x="1032" dy="25">的地方</tspan></text>
-                </g>
-                <g data-color="5">
-                  <path class="shot-arrow" d="M 600 620 V 525" marker-end="url(#shot-arrow-5)" />
-                  <rect x="470" y="620" width="260" height="70" rx="10" />
-                  <text x="482" y="647"><tspan x="482" dy="0">⑤ 狀態列</tspan><tspan x="482" dy="25">目前狀態</tspan></text>
-                </g>
-              </svg>
+            </figure>
+            <div>
+              <ol class="step-list shot-legend">
+                <li><strong>活動列</strong>：切換功能</li>
+                <li><strong>側邊欄</strong>：看所有檔案</li>
+                <li><strong>編輯區</strong>：看檔案內容</li>
+                <li><strong>終端機</strong>：跟 AI 說話的地方</li>
+                <li><strong>狀態列</strong>：目前狀態</li>
+              </ol>
+              <p class="note">截圖是英文介面，換成中文後位置一樣。</p>
             </div>
-            <figcaption>截圖是英文介面，換成中文後位置一樣。</figcaption>
-          </figure>
-          <p class="note">忘記功能在哪：按 Ctrl+Shift+P（Mac：Cmd+Shift+P）打字搜尋。</p>
+          </div>
         </section>
-        <section class="slide" data-title="在 VS Code 打開終端機">
+        <section class="slide slide-dense" data-title="在 VS Code 打開終端機">
           <p class="eyebrow">04 · VS Code 安裝與介紹</p>
           <h2>在 VS Code 打開終端機</h2>
           <p>終端機＝打字下指令的視窗，指令都能複製貼上。</p>
           <ol class="step-list">
-            <li>按 Ctrl+`（Esc 下面那顆鍵，Mac 也一樣）。</li>
-            <li>下方出現終端機，看到這行就能輸入：</li>
+            <li>按 Ctrl+`（Esc 下面那顆鍵，Mac 也一樣）。找不到這顆鍵，就從上方選單選「終端機 → 新增終端機」。</li>
+            <li>下方出現終端機，看到這行就能輸入。它像地址牌，告訴你現在在哪個資料夾：</li>
           </ol>
-          <div class="tabs">
-            <div class="tab-buttons" aria-label="選擇作業系統">
-              <button type="button" data-tab="terminal-prompt-win" data-os="win">Windows</button>
-              <button type="button" data-tab="terminal-prompt-mac" data-os="mac">macOS</button>
-            </div>
-            <div class="tab-panel" id="terminal-prompt-win">
+          <div class="os-compare">
+            <article class="card os-card">
+              <h3>🪟 Windows</h3>
               <pre class="example"><code>PS C:\Users\你的名字\Documents\我的AI助理&gt;</code></pre>
-            </div>
-            <div class="tab-panel" id="terminal-prompt-mac" hidden>
+            </article>
+            <article class="card os-card">
+              <h3>🍎 Mac</h3>
               <pre class="example"><code>你的名字@MacBook 我的AI助理 %</code></pre>
-            </div>
+            </article>
           </div>
-          <p>這行像地址牌，告訴你現在在哪個資料夾。</p>
         </section>
-        <section class="slide" data-title="終端機三個基本動作">
+        <section class="slide slide-dense" data-title="終端機四個基本動作">
           <p class="eyebrow">04 · VS Code 安裝與介紹</p>
-          <h2>終端機三個基本動作</h2>
+          <h2>終端機四個基本動作</h2>
+          <p>這四個指令 Windows、Mac 都一樣。</p>
           <div class="cmd-list">
             <article class="card">
               <p>看清單：這裡有哪些檔案？</p>
               <div>
-                <p class="os-both">Windows、Mac 都一樣</p>
                 <pre class="cmd"><code>ls</code></pre>
               </div>
             </article>
             <article class="card">
-              <p>換位置：走進「每日情報」資料夾。</p>
+              <p>建資料夾：建一個叫「練習」的資料夾。</p>
               <div>
-                <p class="os-both">Windows、Mac 都一樣</p>
-                <pre class="cmd"><code>cd 每日情報</code></pre>
+                <pre class="cmd"><code>mkdir 練習</code></pre>
+              </div>
+            </article>
+            <article class="card">
+              <p>換位置：走進「練習」資料夾。</p>
+              <div>
+                <pre class="cmd"><code>cd 練習</code></pre>
               </div>
             </article>
             <article class="card">
               <p>退一層：回上一個資料夾。</p>
               <div>
-                <p class="os-both">Windows、Mac 都一樣</p>
                 <pre class="cmd"><code>cd ..</code></pre>
-              </div>
-            </article>
-            <article class="card">
-              <p>建一個新資料夾。</p>
-              <div>
-                <p class="os-both">Windows、Mac 都一樣</p>
-                <pre class="cmd"><code>mkdir 新資料夾</code></pre>
               </div>
             </article>
           </div>
@@ -1041,7 +1008,7 @@ Installing Claude Code native build latest...</code></pre>
           <h2>為什麼我需要學這個？</h2>
           <div class="qa">
             <p class="qa-q"><span class="qa-tag">問</span>讓 AI 直接動我的電腦、讀我的檔案，安全嗎？</p>
-            <p class="qa-a"><span class="qa-tag">答</span>聊天 AI 只能看到你貼給它的東西；Agent 能讀檔、改檔、上網、跑指令，能做的事多了，出錯的代價也大了。就像請新助理，給鑰匙前先想好給哪幾把。照這章的守則做，風險就在你的掌控裡。</p>
+            <p class="qa-a"><span class="qa-tag">答</span>聊天 AI 只能看到你貼給它的東西；Agent 能讀檔、改檔、上網、跑指令，能做的事多了，出錯的代價也大了。就像帶新人，給鑰匙前先想好給哪幾把。照這章的守則做，風險就在你的掌控裡。</p>
           </div>
           <p class="why-goal">學完這章，你可以：知道 Agent 有哪些資安風險，用五條守則保護自己的電腦、帳號和公司資料。</p>
         </section>

@@ -847,6 +847,11 @@ kbd {
   }
 }
 
+.shot-legend-lead {
+  margin: 0 0 8px;
+  font-weight: 700;
+}
+
 /* 標題旁的產品圖示 */
 .title-with-logo {
   display: flex;
@@ -866,7 +871,7 @@ kbd {
 }
 
 .title-logo--badge {
-  height: 2.4em;
+  height: 1.5em;
   width: auto;
   border-radius: 10px;
 }
@@ -2905,4 +2910,95 @@ pre.cmd code {
   .loop-flow { grid-template-columns: 1fr; }
   .loop-back { grid-column: 1; height: auto; margin: 0; border: 0; }
   .loop-back span { transform: none; }
+}
+
+/* VS Code 五區塊：截圖放大在左，編號說明在右 */
+.shot-side-wide {
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 28px;
+}
+
+.shot-side-wide .shot-vscode {
+  max-width: none;
+}
+
+@media (max-width: 750px) {
+  .shot-side-wide {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 依畫面高度限制截圖大小，整張放得下 */
+@media (min-width: 751px) {
+  .shot-side-wide .shot-vscode {
+    width: min(860px, calc((100vh - 445px) * 1.586));
+  }
+}
+
+.shot-side-wide .step-list li {
+  margin: 0 0 6px;
+}
+
+.shot-side-wide .note {
+  margin-top: 10px;
+}
+
+/* Windows／Mac 並排對照：一眼看出兩邊差在哪 */
+.os-compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 12px 0;
+}
+
+.os-card {
+  padding: 16px 20px;
+}
+
+.os-card h3 {
+  margin: 0 0 6px;
+}
+
+.os-card p {
+  margin: 4px 0 0;
+}
+
+.os-card pre.example {
+  margin: 4px 0 0;
+}
+
+@media (max-width: 750px) {
+  .os-compare {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 內容較多的投影片：收緊上下留白與行距，一畫面看完 */
+@media (min-width: 751px) {
+  .slide.slide-dense {
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+
+  .slide-dense > h2 {
+    margin-bottom: 16px;
+  }
+
+  .slide-dense .step-list {
+    margin: 12px 0;
+  }
+
+  .slide-dense .step-list li {
+    margin-bottom: 6px;
+  }
+}
+
+@media (min-width: 751px) {
+  .slide-dense .os-compare {
+    margin: 8px 0;
+  }
+
+  .slide-dense .callout {
+    margin: 10px 0 0;
+  }
 }
