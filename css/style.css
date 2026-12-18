@@ -180,6 +180,14 @@ kbd {
   font-size: 0.85rem;
 }
 
+/* 操作說明頁的按鍵放大，箭頭一眼看清楚 */
+.slide[data-title='怎麼使用這份投影片'] kbd {
+  min-width: 1.6em;
+  padding: 2px 8px;
+  text-align: center;
+  font-size: 1.05rem;
+}
+
 [hidden] {
   display: none !important;
 }
