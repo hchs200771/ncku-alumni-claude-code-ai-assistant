@@ -23,6 +23,9 @@
   --terminal: #2e211a;
   --terminal-ink: #ffeee0;
   --terminal-accent: #ffb066;
+  --key-bg: #ffffff;
+  --key-ink: #2e211a;
+  --key-border: #b98a68;
   --header-height: 64px;
   --footer-height: 77px;
   font-family:
@@ -48,6 +51,9 @@
   --warn-ink: #ffc27e;
   --shadow: 0 14px 45px #140a0433;
   --terminal: #1f150f;
+  --key-bg: #fff6ec;
+  --key-ink: #2e211a;
+  --key-border: #c9a184;
 }
 
 /* ==========================================================
@@ -172,12 +178,28 @@ li {
 
 kbd {
   display: inline-block;
-  padding: 3px 10px;
-  background: var(--surface);
-  border: 1px solid var(--border);
+  padding: 0 0.45em;
+  background: var(--key-bg);
+  color: var(--key-ink);
+  border: 1px solid var(--key-border);
   border-bottom-width: 3px;
   border-radius: 7px;
-  font-size: 1.26rem;
+  font-family: inherit;
+  font-size: 0.92em;
+  font-weight: 700;
+  line-height: 1.45;
+  white-space: nowrap;
+}
+
+/* 內文裡的指令：跟按鍵一樣白底粗體，用等寬字區分 */
+:not(pre) > code {
+  padding: 0.05em 0.4em;
+  background: var(--key-bg);
+  color: var(--key-ink);
+  border: 1px solid var(--key-border);
+  border-radius: 6px;
+  font-size: 0.92em;
+  font-weight: 700;
 }
 
 /* 操作說明頁的按鍵放大，箭頭一眼看清楚 */
@@ -566,7 +588,6 @@ kbd {
   50% {
     transform: translateY(3px);
     border-bottom-width: 1px;
-    background: var(--accent-soft);
   }
 }
 
@@ -3001,4 +3022,135 @@ pre.cmd code {
   .slide-dense .callout {
     margin: 10px 0 0;
   }
+}
+
+.os-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+}
+
+.os-logo {
+  height: 1.1em;
+  width: auto;
+  flex: none;
+}
+
+.os-logo--apple {
+  mix-blend-mode: multiply;
+}
+
+:root[data-theme='dark'] .os-logo--apple {
+  filter: invert(1);
+  mix-blend-mode: screen;
+}
+
+/* 行內的作業系統圖示（分頁按鈕、粗體標籤） */
+.os-logo {
+  display: inline-block;
+  vertical-align: -0.15em;
+  margin-right: 0.35em;
+}
+
+.os-card h3 .os-logo {
+  margin-right: 0;
+}
+
+.terminal-shot {
+  display: block;
+  width: 100%;
+  max-width: 408px;
+  height: auto;
+  /* 裁掉截圖頂端上一行文字的殘影 */
+  aspect-ratio: 408 / 53;
+  object-fit: cover;
+  object-position: bottom;
+  border-radius: 8px;
+}
+
+/* 第五章內容較多的投影片：再收緊段落、指令框與卡片的間距，字級不變 */
+@media (min-width: 751px) {
+  #claude-code .slide-dense > .eyebrow,
+  #claude-code .slide-dense > h2 {
+    margin-bottom: 8px;
+  }
+
+  #claude-code .slide-dense > p,
+  #claude-code .slide-dense .tab-panel > p,
+  #claude-code .slide-dense pre,
+  #claude-code .slide-dense .tabs,
+  #claude-code .slide-dense .table-wrap,
+  #claude-code .slide-dense .prompt-card,
+  #claude-code .slide-dense .card-grid {
+    margin-top: 8px;
+    margin-bottom: 8px;
+  }
+
+  #claude-code .slide-dense .card {
+    padding: 12px 18px;
+  }
+
+  #claude-code .slide-dense .card h3,
+  #claude-code .slide-dense .card p {
+    margin: 0 0 4px;
+  }
+
+  #claude-code .slide-dense .callout {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+}
+
+/* 反白：一定要做的關鍵動作 */
+.key-action {
+  margin: 0 0.25em;
+  padding: 0.1em 0.45em;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: 800;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* 直式的授權頁截圖：欄寬配合一畫面的高度 */
+.shot-side-auth {
+  grid-template-columns: minmax(0, 420px) minmax(0, 1fr);
+}
+
+.mode-shot {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: 38px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  object-fit: contain;
+  object-position: left;
+}
+
+@media (max-width: 750px) {
+  .shot-side-auth {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 權限模式對照表 */
+.mode-table td {
+  vertical-align: middle;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  line-height: 1.5;
+}
+
+.mode-table td:first-child {
+  white-space: nowrap;
+}
+
+.mode-table .mode-shot {
+  margin-bottom: 0;
+}
+
+.mode-table .mode-pick td {
+  background: var(--accent-soft);
 }

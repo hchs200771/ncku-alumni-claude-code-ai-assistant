@@ -257,7 +257,7 @@
             <li>如果是 Mac 使用者：在任何一個指令框上方點一次「macOS」，整份投影片的終端機指令都會換成 Mac 版。</li>
             <li>指令和說法沒有「macOS」，代表 Windows、Mac 都一樣，直接複製就好。</li>
             <li>每個指令框右上角都有複製按鈕。直接點它，不用自己選取文字。</li>
-            <li>先看清楚要貼在 VS Code 的終端機，還是 Claude Code 裡，再按 Enter。</li>
+            <li>先看清楚要貼在 VS Code 的終端機，還是 Claude Code 裡，再按 <kbd>Enter</kbd>。</li>
           </ol>
         </section>
       </section>
@@ -547,11 +547,11 @@
           </ol>
           <div class="os-compare">
             <article class="card os-card">
-              <h3>🪟 Windows</h3>
+              <h3><img class="os-logo" src="img/logo/windows.png" alt="" />Windows</h3>
               <p>雙擊 <code>VSCodeUserSetup-….exe</code> 安裝，不用管理員權限。</p>
             </article>
             <article class="card os-card">
-              <h3>🍎 Mac</h3>
+              <h3><img class="os-logo os-logo--apple" src="img/logo/apple.png" alt="" />Mac</h3>
               <p>雙擊 <code>.zip</code> 解壓縮，把 Visual Studio Code 拖進「應用程式」。</p>
             </article>
           </div>
@@ -560,13 +560,13 @@
         <section class="slide" data-title="安裝時要勾的選項">
           <p class="eyebrow">04 · VS Code 安裝與介紹</p>
           <h2>安裝時要勾的選項</h2>
-          <p><strong>如果是用 Windows</strong>：一路按「下一步」。到「選取其他工作」這頁，確認下面都有勾：</p>
+          <p><strong><img class="os-logo" src="img/logo/windows.png" alt="" />如果是用 Windows</strong>：一路按「下一步」。到「選取其他工作」這頁，確認下面都有勾：</p>
           <ol class="step-list">
             <li>兩個「將『以 Code 開啟』動作加入…」都勾（一個是檔案、一個是資料夾）。勾了之後，在資料夾上按右鍵就能用 VS Code 打開。</li>
             <li>加入 PATH（最重要，預設已經勾好；重新啟動後生效）。</li>
             <li>最後一頁勾「啟動 Visual Studio Code」，按「完成」。</li>
           </ol>
-          <p><strong>如果是用 Mac</strong>：不用勾這些，從「應用程式」打開 Visual Studio Code 就好。</p>
+          <p><strong><img class="os-logo os-logo--apple" src="img/logo/apple.png" alt="" />如果是用 Mac</strong>：不用勾這些，從「應用程式」打開 Visual Studio Code 就好。</p>
         </section>
         <section class="slide" data-title="第一次打開：換成中文">
           <p class="eyebrow">04 · VS Code 安裝與介紹</p>
@@ -583,7 +583,7 @@
             <div>
               <p class="shot-legend-lead">沒看到「安裝語言套件」提示的話：</p>
               <ol class="step-list shot-legend">
-              <li>按 Ctrl+Shift+X（Mac：Cmd+Shift+X）打開延伸模組，在搜尋框輸入 chinese。</li>
+              <li>按 <kbd>Ctrl+Shift+X</kbd>（Mac：<kbd>Cmd+Shift+X</kbd>）打開延伸模組，在搜尋框輸入 <code>chinese</code>。</li>
               <li>找寫著「中文(繁體)」的那一個，按右邊的 <strong>Install</strong>（安裝）。上面那個是簡體，不要按錯。</li>
               </ol>
             </div>
@@ -612,7 +612,7 @@
                 <li style="--region-color: var(--shot-3)">跳出「Do you trust the publisher "MS-CEINTL"?」，按 <strong>Trust Publisher &amp; Install</strong>（信任發行者並安裝）。MS-CEINTL 是微軟負責多國語言的團隊，寫著 not verified（未驗證）是正常的。</li>
                 <li style="--region-color: var(--shot-4)">裝好後右下角會問要不要換語言，按 <strong>Change Language and Restart</strong>（變更語言並重新啟動）。</li>
               </ol>
-              <p class="note">重開後還是英文：按 Ctrl+Shift+P（Mac：Cmd+Shift+P），輸入 display，選 Configure Display Language，再選「中文(繁體) zh-tw」並重新啟動。</p>
+              <p class="note">重開後還是英文：按 <kbd>Ctrl+Shift+P</kbd>（Mac：<kbd>Cmd+Shift+P</kbd>），輸入 <code>display</code>，選 Configure Display Language，再選「中文(繁體) zh-tw」並重新啟動。</p>
             </div>
           </div>
         </section>
@@ -621,9 +621,9 @@
           <h2>建立你的 AI 工作資料夾</h2>
           <p>VS Code 一次打開「一整個資料夾」。今天所有練習都放在同一個資料夾裡。</p>
           <ol class="step-list">
-            <li>打開檔案總管（Mac：Finder），進到「文件」，新增資料夾「我的AI助理」。</li>
+            <li>在桌面空白處按右鍵，新增資料夾，取名「我的AI助理」。</li>
             <li>回到 VS Code，上方選單選「檔案 → 開啟資料夾」。</li>
-            <li>選剛剛的「我的AI助理」，按「選擇資料夾」。</li>
+            <li>選桌面上的「我的AI助理」，按「選擇資料夾」（Mac：「打開」）。</li>
             <li>問「是否信任此資料夾中檔案的作者」：自己的資料夾就按「是，我信任作者」。</li>
           </ol>
           <p class="note">之後每個主題（情報、工作助理、網站）都會在裡面再建一個子資料夾。</p>
@@ -659,19 +659,37 @@
           <h2>在 VS Code 打開終端機</h2>
           <p>終端機＝打字下指令的視窗，指令都能複製貼上。</p>
           <ol class="step-list">
-            <li>按 Ctrl+`（Esc 下面那顆鍵，Mac 也一樣）。找不到這顆鍵，就從上方選單選「終端機 → 新增終端機」。</li>
+            <li>按 <kbd>Ctrl+`</kbd>（<kbd>Esc</kbd> 下面那顆鍵，Mac 也一樣）。找不到這顆鍵，就從上方選單選「終端機 → 新增終端機」。</li>
             <li>下方出現終端機，看到這行就能輸入。它像地址牌，告訴你現在在哪個資料夾：</li>
           </ol>
           <div class="os-compare">
             <article class="card os-card">
-              <h3>🪟 Windows</h3>
-              <pre class="example"><code>PS C:\Users\你的名字\Documents\我的AI助理&gt;</code></pre>
+              <h3><img class="os-logo" src="img/logo/windows.png" alt="" />Windows</h3>
+              <pre class="example"><code>PS C:\Users\你的名字\Desktop\我的AI助理&gt;</code></pre>
             </article>
             <article class="card os-card">
-              <h3>🍎 Mac</h3>
-              <pre class="example"><code>你的名字@MacBook 我的AI助理 %</code></pre>
+              <h3><img class="os-logo os-logo--apple" src="img/logo/apple.png" alt="" />Mac</h3>
+              <img class="terminal-shot" src="img/vscode/terminal-mac.png" alt="Mac 終端機的提示：~/Desktop/Projects %，後面是等你輸入的游標" width="408" height="58" loading="lazy" />
+              <p class="note">Desktop 就是桌面。你的最後面會是「我的AI助理」，不是 Projects。</p>
             </article>
           </div>
+        </section>
+        <section class="slide slide-dense" data-title="終端機是什麼">
+          <p class="eyebrow">04 · VS Code 安裝與介紹</p>
+          <h2>終端機是什麼？</h2>
+          <p class="lead">終端機（Terminal）是讓你用純文字指令跟電腦互動的介面。</p>
+          <p>就是電影裡駭客常用的那個黑黑的畫面。看到它不用擔心，它只是一個輸入的介面。</p>
+          <div class="os-compare">
+            <article class="card">
+              <h3>早期的電腦</h3>
+              <p>終端機是連上大型主機的硬體設備。那時沒有視窗和圖示可以點，只能打字下指令。</p>
+            </article>
+            <article class="card">
+              <h3>現在的電腦</h3>
+              <p>終端機多半是指電腦裡的「終端機模擬器」軟體。VS Code 下方的終端機就是這一種。</p>
+            </article>
+          </div>
+          <p class="callout">把它想成跟電腦傳訊息：你打一行字，按 <kbd>Enter</kbd>，它就回你。</p>
         </section>
         <section class="slide slide-dense" data-title="終端機四個基本動作">
           <p class="eyebrow">04 · VS Code 安裝與介紹</p>
@@ -703,7 +721,7 @@
               </div>
             </article>
           </div>
-          <p class="note">按 Tab 可以補完名稱。Ctrl+C 可以中斷目前的指令（Mac 也一樣）。其他事情，之後都可以直接請 AI 幫你做。</p>
+          <p class="note">按 <kbd>Tab</kbd> 可以補完檔案或資料夾名稱。<kbd>Ctrl+C</kbd> 可以中斷目前的指令（Mac 也一樣）。其他事情，之後都可以直接請 AI 幫你做。</p>
         </section>
       </section>
 
@@ -717,15 +735,15 @@
           </div>
           <p class="why-goal">學完這章，你可以：安裝並登入 Claude Code，用中文請它整理一個資料夾。</p>
         </section>
-        <section class="slide" data-title="安裝 Claude Code">
+        <section class="slide slide-dense" data-title="安裝 Claude Code">
           <p class="eyebrow">05 · Claude Code 安裝與登入</p>
           <h2>安裝 Claude Code</h2>
-          <p>在 VS Code 的終端機貼上你系統的那一格，按 Enter。</p>
+          <p>在 VS Code 的終端機貼上你系統的那一格，按 <kbd>Enter</kbd>。</p>
           <div class="tabs">
             <div class="tab-buttons" aria-label="選擇作業系統">
-              <button type="button" data-tab="claude-install-0" data-os="win">Windows（PowerShell）</button>
-              <button type="button" data-tab="claude-install-1" data-os="win">Windows CMD</button>
-              <button type="button" data-tab="claude-install-2" data-os="mac">macOS</button>
+              <button type="button" data-tab="claude-install-0" data-os="win"><img class="os-logo" src="img/logo/windows.png" alt="" />Windows（PowerShell）</button>
+              <button type="button" data-tab="claude-install-1" data-os="win"><img class="os-logo" src="img/logo/windows.png" alt="" />Windows CMD</button>
+              <button type="button" data-tab="claude-install-2" data-os="mac"><img class="os-logo os-logo--apple" src="img/logo/apple.png" alt="" />macOS</button>
             </div>
             <div class="tab-panel" id="claude-install-0">
               <pre class="cmd"><code>irm https://claude.ai/install.ps1 | iex</code></pre>
@@ -745,14 +763,14 @@
 Installing Claude Code native build latest...</code></pre>
           <p class="note">出現「not a valid…」或「not recognized」：貼錯格，換另一格。</p>
         </section>
-        <section class="slide" data-title="剛剛那行指令在做什麼">
+        <section class="slide slide-dense" data-title="剛剛那行指令在做什麼">
           <p class="eyebrow">05 · Claude Code 安裝與登入</p>
           <h2>剛剛那行指令在做什麼</h2>
           <p class="lead">下載安裝程式，然後直接執行它。</p>
           <div class="tabs">
             <div class="tab-buttons" aria-label="選擇作業系統">
-              <button type="button" data-tab="install-explain-win" data-os="win">Windows</button>
-              <button type="button" data-tab="install-explain-mac" data-os="mac">macOS</button>
+              <button type="button" data-tab="install-explain-win" data-os="win"><img class="os-logo" src="img/logo/windows.png" alt="" />Windows</button>
+              <button type="button" data-tab="install-explain-mac" data-os="mac"><img class="os-logo os-logo--apple" src="img/logo/apple.png" alt="" />macOS</button>
             </div>
             <div class="tab-panel" id="install-explain-win">
               <div class="table-wrap">
@@ -804,45 +822,40 @@ Installing Claude Code native build latest...</code></pre>
             「抓下來直接執行」只用在官方網址，來路不明的不要貼。
           </p>
         </section>
-        <section class="slide" data-title="確認安裝成功">
+        <section class="slide slide-dense" data-title="讓電腦找得到 claude">
+          <p class="eyebrow">05 · Claude Code 安裝與登入</p>
+          <h2>讓電腦找得到 claude</h2>
+          <p>裝完還差一步，每個人都要做。</p>
+          <div class="tabs">
+            <div class="tab-buttons" aria-label="選擇作業系統">
+              <button type="button" data-tab="claude-path-win" data-os="win"><img class="os-logo" src="img/logo/windows.png" alt="" />Windows</button>
+              <button type="button" data-tab="claude-path-mac" data-os="mac"><img class="os-logo os-logo--apple" src="img/logo/apple.png" alt="" />macOS</button>
+            </div>
+            <div class="tab-panel" id="claude-path-win">
+              <p>① 貼上這行，把 claude 加進 PATH（電腦找程式的通訊錄）：</p>
+              <pre class="cmd"><code>[Environment]::SetEnvironmentVariable(&#x27;Path&#x27;, [Environment]::GetEnvironmentVariable(&#x27;Path&#x27;, &#x27;User&#x27;) + &quot;;$HOME\.local\bin&quot;, &#x27;User&#x27;)</code></pre>
+              <p>② <mark class="key-action">把 VS Code 整個關掉重開</mark></p>
+              <p class="note">沒做這兩步，打 <code>claude</code> 會看到「無法辨識 'claude' 詞彙…」。</p>
+            </div>
+            <div class="tab-panel" id="claude-path-mac" hidden>
+              <p>① 貼上這行，把 claude 加進 PATH（電腦找程式的通訊錄）：</p>
+              <pre class="cmd"><code>echo 'export PATH="$HOME/.local/bin:$PATH"' &gt;&gt; ~/.zshrc &amp;&amp; source ~/.zshrc</code></pre>
+              <p>② <mark class="key-action">把 VS Code 整個關掉重開</mark></p>
+              <p class="note">沒做這兩步，打 <code>claude</code> 會看到「command not found: claude」。</p>
+            </div>
+          </div>
+        </section>
+        <section class="slide slide-dense" data-title="確認安裝成功">
           <p class="eyebrow">05 · Claude Code 安裝與登入</p>
           <h2>確認安裝成功</h2>
           <p class="os-both">Windows、Mac 都一樣</p>
           <pre class="cmd"><code>claude --version</code></pre>
           <p>看到版本號，例如 2.1.x（Claude Code），就是裝好了。</p>
-          <p class="os-both">Windows、Mac 都一樣</p>
           <pre class="cmd"><code>claude doctor</code></pre>
           <p>做健康檢查，只看不改。</p>
-          <p class="note">若顯示找不到 claude，先把 VS Code 整個關掉重開；只開新的終端機不夠。還是不行就看下一張。</p>
+          <p class="note">若顯示找不到 claude，先把 VS Code 整個關掉重開；只開新的終端機不夠。還是不行就回上一張再做一次；再不行＝沒裝完，回去重裝。</p>
         </section>
-        <section class="slide" data-title="卡關：無法辨識 claude">
-          <p class="eyebrow">05 · Claude Code 安裝與登入</p>
-          <h2>卡關：無法辨識 claude</h2>
-          <div class="tabs">
-            <div class="tab-buttons" aria-label="選擇作業系統">
-              <button type="button" data-tab="claude-path-win" data-os="win">Windows</button>
-              <button type="button" data-tab="claude-path-mac" data-os="mac">macOS</button>
-            </div>
-            <div class="tab-panel" id="claude-path-win">
-              <pre class="example"><code>claude : 無法辨識 'claude' 詞彙是否為 Cmdlet、函數、指令檔或可執行程式的名稱。</code></pre>
-              <p>電腦找不到程式。依序執行：① 加進 PATH（電腦找程式的通訊錄）</p>
-              <pre class="cmd"><code>[Environment]::SetEnvironmentVariable(&#x27;Path&#x27;, [Environment]::GetEnvironmentVariable(&#x27;Path&#x27;, &#x27;User&#x27;) + &quot;;$HOME\.local\bin&quot;, &#x27;User&#x27;)</code></pre>
-              <p>② 現在就啟動：</p>
-              <pre class="cmd"><code>&amp; &quot;$HOME\.local\bin\claude.exe&quot;</code></pre>
-            </div>
-            <div class="tab-panel" id="claude-path-mac" hidden>
-              <pre class="example"><code>zsh: command not found: claude</code></pre>
-              <p>電腦找不到程式。依序執行：① 加進 PATH（電腦找程式的通訊錄）</p>
-              <pre class="cmd"><code>echo 'export PATH="$HOME/.local/bin:$PATH"' &gt;&gt; ~/.zshrc &amp;&amp; source ~/.zshrc</code></pre>
-              <p>② 現在就啟動：</p>
-              <pre class="cmd"><code>~/.local/bin/claude</code></pre>
-            </div>
-          </div>
-          <p class="note">
-            重開 VS Code 後打 claude 就好。② 找不到檔案＝沒裝完，回去重裝。
-          </p>
-        </section>
-        <section class="slide" data-title="裝不起來怎麼辦">
+        <section class="slide slide-dense" data-title="裝不起來怎麼辦">
           <p class="eyebrow">05 · Claude Code 安裝與登入</p>
           <h2>還是裝不起來？先跟上課程</h2>
           <p>不要一個人卡在安裝。先用下面的方法跟上，裝的事交給助教：</p>
@@ -856,89 +869,200 @@ Installing Claude Code native build latest...</code></pre>
           </ol>
           <p class="note">公司電腦被擋住不能裝：今天先用網頁版跟著做，回家用自己的電腦裝。</p>
         </section>
-        <section class="slide" data-title="第一次登入：授權流程">
+        <section class="slide slide-dense" data-title="第一次登入 1：外觀與登入方式">
           <p class="eyebrow">05 · Claude Code 安裝與登入</p>
-          <h2>第一次登入：授權流程</h2>
+          <h2>第一次登入 1：外觀與登入方式</h2>
           <p class="os-both">Windows、Mac 都一樣</p>
           <pre class="cmd"><code>claude</code></pre>
-          <ol class="step-list">
-            <li>用方向鍵選外觀主題，按 Enter。</li>
-            <li>登入方式選 Claude account with subscription（不是 Console）。</li>
-            <li>瀏覽器打開授權頁，拉到最下面按「授權」。</li>
-            <li>回終端機看到登入成功，按 Enter。</li>
-            <li>問 trust this folder：選 Yes。</li>
-          </ol>
-          <p class="note">瀏覽器沒打開：按住 Ctrl（Mac：Cmd）點終端機裡的網址。給你代碼就貼回終端機。</p>
-          <p class="note">看到「API Error: 400 …Consumer Terms…」：到 <a href="https://claude.ai">claude.ai</a> 按同意條款，再回來問一次。</p>
+          <div class="shot-side">
+            <div class="shot-stack">
+              <figure class="shot">
+                <div class="shot-frame">
+                  <img src="img/claude-code/login-theme.png" alt="終端機畫面：Choose the text style，游標停在 Auto (match terminal)，下面還有 Dark mode、Light mode 等選項" width="1210" height="488" loading="lazy" />
+                  <span class="shot-mark shot-mark-left" data-color="1" style="left:2%;top:31.5%;width:42%;height:10%" aria-hidden="true"><b>1</b></span>
+                </div>
+              </figure>
+              <figure class="shot">
+                <div class="shot-frame">
+                  <img src="img/claude-code/login-method.png" alt="終端機畫面：Select login method，第一項是 Claude account with subscription，第二項是 Anthropic Console account" width="1428" height="268" loading="lazy" />
+                  <span class="shot-mark shot-mark-left" data-color="2" style="left:2%;top:41%;width:92%;height:17%" aria-hidden="true"><b>2</b></span>
+                </div>
+              </figure>
+            </div>
+            <ol class="step-list shot-legend">
+              <li><strong>選外觀</strong>：用方向鍵 <kbd>↑</kbd> <kbd>↓</kbd> 移動，按 <kbd>Enter</kbd>。不知道選哪個，就直接按 <kbd>Enter</kbd>。</li>
+              <li><strong>選登入方式</strong>：選第 1 個 Claude account with subscription（用訂閱登入），按 <kbd>Enter</kbd>。不要選 Console，那是另外計費的。</li>
+            </ol>
+          </div>
         </section>
-        <section class="slide" data-title="開兩個終端機：一個聊天、一個下指令">
+        <section class="slide slide-dense" data-title="第一次登入 2：在瀏覽器按授權">
+          <p class="eyebrow">05 · Claude Code 安裝與登入</p>
+          <h2>第一次登入 2：在瀏覽器按授權</h2>
+          <div class="shot-side shot-side-auth">
+            <figure class="shot">
+                <div class="shot-frame">
+                  <img src="img/claude-code/web-authorize.png" alt="瀏覽器授權頁：Claude Code would like to connect to your Claude chat account，下方有白色的 Authorize 按鈕和 Decline" width="880" height="1100" loading="lazy" />
+                  <span class="shot-mark shot-mark-left" data-color="1" style="left:10.4%;top:79.5%;width:79%;height:6.5%" aria-hidden="true"><b>1</b></span>
+                </div>
+              </figure>
+            <div>
+              <ol class="step-list shot-legend">
+                <li>瀏覽器會自動打開。先登入 Claude，再拉到最下面按 <strong>Authorize</strong>（授權）。</li>
+                <li>如果出現一串代碼，按 <strong>Copy code</strong>（複製），回終端機貼上，按 <kbd>Enter</kbd>。沒出現就跳過。</li>
+              </ol>
+              <figure class="shot">
+                <div class="shot-frame">
+                  <img src="img/claude-code/web-auth-code.png" alt="瀏覽器頁面：Authentication code，Paste this into Claude Code，下方有 Copy code 按鈕，代碼已模糊處理" width="1660" height="400" loading="lazy" />
+                  <span class="shot-mark shot-mark-left" data-color="2" style="left:42.5%;top:78%;width:15%;height:17%" aria-hidden="true"><b>2</b></span>
+                </div>
+              </figure>
+              <p class="note">瀏覽器沒打開：按住 <kbd>Ctrl</kbd>（Mac：<kbd>Cmd</kbd>）點終端機裡的網址。</p>
+              <p class="note">圖片來源：<a href="https://www.analyticsvidhya.com/blog/2026/08/how-to-install-claude-code/">Analytics Vidhya</a>。你的畫面可能略有不同。</p>
+            </div>
+          </div>
+        </section>
+        <section class="slide slide-dense" data-title="第一次登入 3：信任資料夾">
+          <p class="eyebrow">05 · Claude Code 安裝與登入</p>
+          <h2>第一次登入 3：信任資料夾</h2>
+          <p>回終端機，看到 Login successful（登入成功）就按 <kbd>Enter</kbd>。接著會問你信不信任這個資料夾：</p>
+          <div class="shot-side">
+            <figure class="shot">
+                <div class="shot-frame">
+                  <img src="img/claude-code/web-trust-folder.png" alt="終端機畫面：Accessing workspace，問這是不是你建立或信任的專案，選項是 Yes, I trust this folder 和 No, exit" width="1830" height="715" loading="lazy" />
+                  <span class="shot-mark shot-mark-left" data-color="1" style="left:0.3%;top:12.8%;width:14.5%;height:9.4%" aria-hidden="true"><b>1</b></span>
+                  <span class="shot-mark shot-mark-left" data-color="2" style="left:0.3%;top:72.4%;width:35.5%;height:8%" aria-hidden="true"><b>2</b></span>
+                </div>
+              </figure>
+            <ol class="step-list shot-legend">
+              <li><strong>先看路徑</strong>：你的最後面應該是「我的AI助理」。</li>
+              <li>是自己的資料夾，就選 <strong>Yes, I trust this folder</strong>（信任），按 <kbd>Enter</kbd>。</li>
+            </ol>
+          </div>
+          <p class="callout">看到「API Error: 400 …Consumer Terms…」：到 <a href="https://claude.ai">claude.ai</a> 按同意條款，再回來問一次。</p>
+          <p class="note">圖片來源：<a href="https://www.analyticsvidhya.com/blog/2026/08/how-to-install-claude-code/">Analytics Vidhya</a>。你的畫面可能略有不同。</p>
+        </section>
+        <section class="slide slide-dense" data-title="開兩個終端機：一個聊天、一個下指令">
           <p class="eyebrow">05 · Claude Code 安裝與登入</p>
           <h2>開兩個終端機：一個聊天、一個下指令</h2>
           <p>Claude Code 開著的時候，那個終端機就只能跟 Claude 說話。要打終端機指令，用另一個終端機。</p>
-          <ol class="step-list">
-            <li>按終端機面板右上角的「+」，開第二個終端機。</li>
-            <li>面板右邊的清單可以切換：一個跑 Claude，一個打指令。</li>
-            <li>看到 PS C:\…&gt;（Windows）或 …%（Mac）：這是終端機提示。</li>
-            <li>看到 Claude 的輸入框：這是 Claude Code。</li>
-          </ol>
-          <p class="note">要離開 Claude Code：輸入 /exit，或連按兩次 Ctrl+C（Mac 也一樣）。</p>
-        </section>
-        <section class="slide" data-title="權限模式與安全">
-          <p class="eyebrow">05 · Claude Code 安裝與登入</p>
-          <h2>權限模式與安全</h2>
-          <p>改檔、上網、跑指令前，它會先問你。按 Shift+Tab 切換模式。</p>
-          <div class="card-grid">
-            <article class="card">
-              <h3>每件事都先問（建議新手）</h3>
-              <p>預設模式。每個動作都問你，最安全。</p>
-            </article>
-            <article class="card">
-              <h3>accept edits（接受編輯）</h3>
-              <p>寫檔、改檔不再一件一件問。熟悉後再用。</p>
-            </article>
-            <article class="card">
-              <h3>plan（計畫）</h3>
-              <p>只看、只規劃，不動手。想先聽它的計畫時用。</p>
-            </article>
-            <article class="card">
-              <h3>auto（自動）</h3>
-              <p>由另一個 AI 幫你把關。有些版本一打開就是這個模式。</p>
-            </article>
+          <div class="shot-side">
+            <div class="shot-stack">
+              <figure class="shot">
+                <div class="shot-frame">
+                  <img src="img/claude-code/terminal-plus.png" alt="VS Code 終端機面板右上角的按鈕列，有一個加號" width="737" height="50" loading="lazy" />
+                  <span class="shot-mark shot-mark-above" data-color="1" style="left:64.3%;top:4%;width:7.2%;height:92%" aria-hidden="true"><b>1</b></span>
+                </div>
+              </figure>
+              <figure class="shot">
+                <div class="shot-frame">
+                  <img src="img/claude-code/input-box.png" alt="Claude Code 的畫面：上方是版本和資料夾，中間是輸入框，下方顯示 manual mode on" width="1174" height="444" loading="lazy" />
+                  <span class="shot-mark shot-mark-left" data-color="2" style="left:1%;top:60%;width:97%;height:26%" aria-hidden="true"><b>2</b></span>
+                </div>
+              </figure>
+            </div>
+            <ol class="step-list shot-legend">
+              <li>按終端機面板右上角的「+」，開第二個終端機。面板右邊的清單可以切換。</li>
+              <li>看到這種<strong>輸入框</strong>：這是 Claude Code，可以打中文跟它說話。</li>
+              <li>看到 PS C:\…&gt;（Windows）或 …%（Mac）：這是終端機，只能打指令。</li>
+            </ol>
           </div>
-          <p>今天請切到輸入框下方「沒有模式名稱」＝每件事都先問。</p>
-          <p class="callout">
-            看清楚再按 Yes，先不要選「don’t ask again」。看不懂就問：「這一步會做什麼？」
-          </p>
-          <p class="note">Esc 叫它停；Esc 兩次回到之前。刪掉的檔案不一定救得回來。</p>
+          <p class="note">要離開 Claude Code：輸入 <code>/exit</code>，或連按兩次 <kbd>Ctrl+C</kbd>（Mac 也一樣）。</p>
         </section>
-        <section class="slide" data-title="常用指令小卡">
+        <section class="slide slide-dense" data-title="它問你的時候，怎麼選">
+          <p class="eyebrow">05 · Claude Code 安裝與登入</p>
+          <h2>它問你的時候，怎麼選？</h2>
+          <p>改檔、上網、跑指令前，Claude 會先停下來問你。例如請它建立一個檔案：</p>
+          <div class="shot-side shot-side-wide">
+            <figure class="shot">
+                <div class="shot-frame">
+                  <img src="img/claude-code/permission.png" alt="Claude Code 問 Do you want to create 測試.txt，選項 1 是 Yes，選項 2 是 Yes 並切換到 accept edits，選項 3 是 No" width="1680" height="664" loading="lazy" />
+                  <span class="shot-mark shot-mark-left" data-color="1" style="left:2.5%;top:56.1%;width:10%;height:7.2%" aria-hidden="true"><b>1</b></span>
+                  <span class="shot-mark shot-mark-left" data-color="2" style="left:2.5%;top:63.6%;width:95%;height:12.2%" aria-hidden="true"><b>2</b></span>
+                  <span class="shot-mark shot-mark-left" data-color="3" style="left:2.5%;top:76.1%;width:10%;height:7.2%" aria-hidden="true"><b>3</b></span>
+                </div>
+              </figure>
+            <ol class="step-list shot-legend">
+              <li><strong>Yes</strong>：這次可以。今天都選這個。</li>
+              <li><strong>Yes, and switch to…</strong>：之後改檔不再問。先不要選。</li>
+              <li><strong>No</strong>：不要做。按 <kbd>Esc</kbd> 也可以。</li>
+            </ol>
+          </div>
+          <p class="callout">看清楚再按 Yes，先不要選「don’t ask again」。看不懂就問：「這一步會做什麼？」</p>
+          <p class="note">做到一半想叫它停，按 <kbd>Esc</kbd>；按兩次可以回到之前。刪掉的檔案不一定救得回來。</p>
+        </section>
+        <section class="slide slide-dense" data-title="權限模式與安全">
+          <p class="eyebrow">05 · Claude Code 安裝與登入</p>
+          <h2>權限模式：看輸入框下面那行字</h2>
+          <p>按 <kbd>Shift+Tab</kbd> 切換模式，輸入框下面的字會跟著變。</p>
+          <div class="table-wrap">
+            <table class="table-compact mode-table">
+              <thead>
+                <tr>
+                  <th scope="col">模式名稱</th>
+                  <th scope="col">畫面上的字</th>
+                  <th scope="col">它會怎麼做</th>
+                  <th scope="col">什麼時候用</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="mode-pick">
+                  <td><strong>Manual mode</strong><br />手動模式</td>
+                  <td><img class="mode-shot" src="img/claude-code/mode-manual.png" alt="輸入框下方顯示 manual mode on" width="380" height="92" loading="lazy" /></td>
+                  <td>改檔、跑指令、上網前，都先問你。</td>
+                  <td>新手、重要的檔案</td>
+                </tr>
+                <tr>
+                  <td><strong>Accept edits</strong><br />接受編輯</td>
+                  <td><img class="mode-shot" src="img/claude-code/mode-accept.png" alt="輸入框下方顯示 accept edits on" width="416" height="92" loading="lazy" /></td>
+                  <td>在工作資料夾裡改檔不再問，其他多半還是會問。</td>
+                  <td>熟悉之後</td>
+                </tr>
+                <tr>
+                  <td><strong>Plan mode</strong><br />計畫模式</td>
+                  <td><img class="mode-shot" src="img/claude-code/mode-plan.png" alt="輸入框下方顯示 plan mode on" width="344" height="92" loading="lazy" /></td>
+                  <td>只看、只規劃，不動手改檔。</td>
+                  <td>想先聽它的計畫</td>
+                </tr>
+                <tr>
+                  <td><strong>Auto mode</strong><br />自動模式</td>
+                  <td><img class="mode-shot" src="img/claude-code/mode-auto.png" alt="輸入框下方顯示 auto mode on" width="362" height="92" loading="lazy" /></td>
+                  <td>不問你，由另一個 AI 把關。新版一打開就是這個。</td>
+                  <td>熟悉之後的長任務</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="callout">今天請切到 <mark class="key-action">manual mode on</mark>。舊版這個模式不會顯示名稱。</p>
+        </section>
+        <section class="slide slide-dense" data-title="常用指令小卡">
           <p class="eyebrow">05 · Claude Code 安裝與登入</p>
           <h2>常用指令小卡</h2>
           <p>這些斜線開頭的指令，在 Claude Code 裡輸入：</p>
+          <p class="os-both">Windows、Mac 都一樣</p>
           <div class="card-grid">
             <article class="card">
               <p>查說明。</p>
-              <p class="os-both">Windows、Mac 都一樣</p>
               <pre class="cmd"><code>/help</code></pre>
             </article>
             <article class="card">
               <p>開新對話，換一個主題時用。</p>
-              <p class="os-both">Windows、Mac 都一樣</p>
               <pre class="cmd"><code>/clear</code></pre>
             </article>
             <article class="card">
               <p>挑一段舊對話繼續。</p>
-              <p class="os-both">Windows、Mac 都一樣</p>
               <pre class="cmd"><code>/resume</code></pre>
             </article>
             <article class="card">
               <p>看用量：這段時間還剩多少額度。</p>
-              <p class="os-both">Windows、Mac 都一樣</p>
               <pre class="cmd"><code>/usage</code></pre>
+            </article>
+            <article class="card">
+              <p>重新登入，或換一個帳號。</p>
+              <pre class="cmd"><code>/login</code></pre>
             </article>
           </div>
           <p class="note">
-            要換行不送出：按 Ctrl+J（Mac 也一樣）。在 Claude Code 裡執行一次 /terminal-setup 之後，VS Code 也能用 Shift+Enter 換行。
+            要換行不送出：按 <kbd>Ctrl+J</kbd>（Mac 也一樣）。在 Claude Code 裡執行一次 <code>/terminal-setup</code> 之後，VS Code 也能用 <kbd>Shift+Enter</kbd> 換行。
           </p>
         </section>
         <section class="slide" data-title="試用 1：先聊聊">
@@ -962,7 +1086,7 @@ Installing Claude Code native build latest...</code></pre>
           </div>
           <p class="note">Claude 要建立檔案前會先問你，看清楚再按 Yes。建好後看看 VS Code 左邊，是不是多了一個資料夾？</p>
         </section>
-        <section class="slide" data-title="試用 3：整理練習資料夾">
+        <section class="slide slide-dense" data-title="試用 3：整理練習資料夾">
           <p class="eyebrow">05 · Claude Code 安裝與登入</p>
           <h2>試用 3：整理練習資料夾</h2>
           <p>在同一個 Claude Code 裡接著說：</p>
@@ -1051,7 +1175,7 @@ Installing Claude Code native build latest...</code></pre>
             <li>只把這次要處理的檔案複製進去，正本留在原處。</li>
             <li>它要碰資料夾外面的檔案時，先停下來問自己：真的需要嗎？</li>
           </ol>
-          <p class="callout">不要在 C 槽根目錄、整個「桌面」或整個「文件」資料夾裡打 claude。</p>
+          <p class="callout">不要在 C 槽根目錄、整個「桌面」或整個「文件」資料夾裡打 <code>claude</code>。</p>
         </section>
         <section class="slide" data-title="守則二：看清楚再按 Yes">
           <p class="eyebrow">06 · AI Agent 資安守則</p>
@@ -1143,8 +1267,8 @@ Installing Claude Code native build latest...</code></pre>
           <p class="eyebrow">06 · AI Agent 資安守則</p>
           <h2>出事了怎麼辦？</h2>
           <ol class="step-list">
-            <li><strong>先停</strong>：按 Esc，叫它馬上停下來。</li>
-            <li><strong>復原檔案</strong>：空白輸入列連按兩次 Esc（rewind），回到出事之前。</li>
+            <li><strong>先停</strong>：按 <kbd>Esc</kbd>，叫它馬上停下來。</li>
+            <li><strong>復原檔案</strong>：空白輸入列連按兩次 <kbd>Esc</kbd>（rewind），回到出事之前。</li>
             <li>它用指令刪掉的檔案不一定救得回來，這時從備份拿。</li>
             <li><strong>換密碼</strong>：密碼或金鑰貼出去了，立刻到那個網站改密碼、作廢金鑰。</li>
             <li><strong>斷開連接</strong>：懷疑連接器被亂用，先中斷連接再查。</li>
@@ -1155,12 +1279,12 @@ Installing Claude Code native build latest...</code></pre>
           <p class="eyebrow">06 · AI Agent 資安守則</p>
           <h2>每次開工前的資安檢查清單</h2>
           <ol class="step-list">
-            <li>我在專用資料夾裡打開 claude，不是整個桌面或文件。</li>
+            <li>我在專用資料夾裡打開 <code>claude</code>，不是整個桌面或文件。</li>
             <li>要處理的檔案已經複製一份，正本有備份。</li>
             <li>資料裡沒有密碼、金鑰、身分證號。</li>
             <li>客戶資料已經去識別化。</li>
-            <li>輸入框下方沒有顯示 accept edits、auto 等模式名稱，也就是「每件事都先問」。</li>
-            <li>有顯示模式名稱的話，按 Shift+Tab 切回來。</li>
+            <li>輸入框下方顯示 manual mode on，也就是「每件事都先問」。</li>
+            <li>顯示的是別的模式，就按 <kbd>Shift+Tab</kbd> 切回來。</li>
             <li>它要刪檔、寄信、上傳、安裝時，我會先按 No 問清楚。</li>
             <li>讀網頁或信件的工作，我只讓它整理，不讓它動手。</li>
             <li>重要的數字、日期、人名，我會自己對照原始來源。</li>
@@ -1182,7 +1306,7 @@ Installing Claude Code native build latest...</code></pre>
         <section class="slide" data-title="準備資料夾">
           <p class="eyebrow">07 · 專屬情報分析師</p>
           <h2>準備資料夾</h2>
-          <p>先離開剛剛的 Claude Code（輸入 /exit），在終端機依序執行：</p>
+          <p>先離開剛剛的 Claude Code（輸入 <code>/exit</code>），在終端機依序執行：</p>
           <p class="os-both">Windows、Mac 都一樣</p>
           <pre class="cmd"><code>mkdir 每日情報</code></pre>
           <pre class="cmd"><code>cd 每日情報</code></pre>
@@ -1217,7 +1341,7 @@ Installing Claude Code native build latest...</code></pre>
           <h2>看報告</h2>
           <ol class="step-list">
             <li>VS Code 左邊多了一個「報告」資料夾，點開裡面今天的檔案。</li>
-            <li>按 Ctrl+Shift+V（Mac：Cmd+Shift+V），看排版好的預覽。</li>
+            <li>按 <kbd>Ctrl+Shift+V</kbd>（Mac：<kbd>Cmd+Shift+V</kbd>），看排版好的預覽。</li>
             <li>隨機點兩則來源連結，確認新聞真的存在、內容對得上。</li>
           </ol>
           <p class="callout">每份報告都存在你的電腦裡。一個月後，你就有一整個月的產業資料可以回頭查。</p>
@@ -1275,8 +1399,8 @@ Installing Claude Code native build latest...</code></pre>
           <p>設定排程不用自己學，請 Claude Code 幫你。在「每日情報」資料夾的 Claude Code 裡說：</p>
           <div class="tabs">
             <div class="tab-buttons" aria-label="選擇作業系統">
-              <button type="button" data-tab="schedule-0" data-os="win">Windows</button>
-              <button type="button" data-tab="schedule-1" data-os="mac">macOS</button>
+              <button type="button" data-tab="schedule-0" data-os="win"><img class="os-logo" src="img/logo/windows.png" alt="" />Windows</button>
+              <button type="button" data-tab="schedule-1" data-os="mac"><img class="os-logo os-logo--apple" src="img/logo/apple.png" alt="" />macOS</button>
             </div>
             <div class="tab-panel" id="schedule-0">
               <div class="prompt-card">
@@ -1411,13 +1535,13 @@ claude</code></pre>
           <ol class="step-list">
             <li>打開 <a href="https://claude.ai/customize/connectors">claude.ai/customize/connectors</a>（連接器設定頁）。</li>
             <li>找到 Gmail，按連接（Connect），登入 Google 帳號並允許存取。</li>
-            <li>回到 Claude Code，輸入 /mcp，清單裡看得到 Gmail 就是連上了。</li>
+            <li>回到 Claude Code，輸入 <code>/mcp</code>，清單裡看得到 Gmail 就是連上了。</li>
           </ol>
           <div class="prompt-card">
             <pre class="cmd"><code>列出我今天的未讀信件，分成「要我回覆」「只要知道」「廣告」三類。「要我回覆」的每封幫我在 Gmail 建立回覆草稿，不要寄出。</code></pre>
           </div>
           <p class="callout">只讓它建草稿，不要叫它寄信。公司信箱先確認公司規定能不能連接 AI。</p>
-          <p class="note">連接後 Claude Code 每次讀信都會先問你。看不到 Gmail：先 /exit 再重新打 claude。</p>
+          <p class="note">連接後 Claude Code 每次讀信都會先問你。看不到 Gmail：先 <code>/exit</code> 再重新打 <code>claude</code>。</p>
         </section>
       </section>
 
@@ -1542,14 +1666,14 @@ claude</code></pre>
           <ol class="step-list">
             <li>它會建立 index.html，並打開瀏覽器給你看。</li>
             <li>沒有自動打開：在檔案總管（Mac：Finder）雙擊 index.html。</li>
-            <li>看看手機版：在 Chrome 或 Edge 按 F12（Mac：Cmd+Option+I），再按左上角的手機圖示。</li>
+            <li>看看手機版：在 Chrome 或 Edge 按 <kbd>F12</kbd>（Mac：<kbd>Cmd+Option+I</kbd>），再按左上角的手機圖示。</li>
           </ol>
           <p class="note">index.html 是網站首頁的檔名。你可以在 VS Code 點開它看看，那就是 AI 寫的程式碼，不用看懂。</p>
         </section>
         <section class="slide" data-title="一句話一個修改">
           <p class="eyebrow">09 · 個人網站設計師</p>
           <h2>一句話一個修改</h2>
-          <p>每改一次，回瀏覽器按 F5（Mac：Cmd+R）重新整理看結果。一次只改一件事，比較好檢查：</p>
+          <p>每改一次，回瀏覽器按 <kbd>F5</kbd>（Mac：<kbd>Cmd+R</kbd>）重新整理看結果。一次只改一件事：</p>
           <div class="prompt-card">
             <pre class="cmd"><code>整體換成深藍色配金色，看起來更穩重專業。</code></pre>
           </div>
@@ -1570,8 +1694,8 @@ claude</code></pre>
               <p>「剛剛那個改動我不喜歡，改回上一版。」</p>
             </article>
             <article class="card">
-              <h3>Esc 兩次</h3>
-              <p>在空白輸入列連按兩次 Esc，選要回到哪一句話之前（rewind）。</p>
+              <h3><kbd>Esc</kbd> 兩次</h3>
+              <p>在空白輸入列連按兩次 <kbd>Esc</kbd>，選要回到哪一句話之前（rewind）。</p>
             </article>
             <article class="card">
               <h3>先備份</h3>
@@ -1881,15 +2005,15 @@ claude</code></pre>
                   <td>離開 Claude Code</td>
                 </tr>
                 <tr>
-                  <td>Shift+Tab</td>
+                  <td><kbd>Shift+Tab</kbd></td>
                   <td>切換權限模式</td>
                 </tr>
                 <tr>
-                  <td>Esc / Esc 兩次</td>
+                  <td><kbd>Esc</kbd> / <kbd>Esc</kbd> 兩次</td>
                   <td>叫它停下 / 回到之前（rewind）</td>
                 </tr>
                 <tr>
-                  <td>Ctrl+J</td>
+                  <td><kbd>Ctrl+J</kbd></td>
                   <td>換行不送出</td>
                 </tr>
               </tbody>
@@ -1903,8 +2027,8 @@ claude</code></pre>
           <p>狀態列（status line）是 Claude Code 輸入框下方的一行字，可以顯示目前用哪個模型、在哪個資料夾、這段對話用了多少。不用自己寫，在 Claude Code 裡輸入下面這句，它會幫你做好。</p>
           <div class="tabs">
             <div class="tab-buttons" aria-label="選擇作業系統">
-              <button type="button" data-tab="statusline-win" data-os="win">Windows</button>
-              <button type="button" data-tab="statusline-mac" data-os="mac">macOS</button>
+              <button type="button" data-tab="statusline-win" data-os="win"><img class="os-logo" src="img/logo/windows.png" alt="" />Windows</button>
+              <button type="button" data-tab="statusline-mac" data-os="mac"><img class="os-logo os-logo--apple" src="img/logo/apple.png" alt="" />macOS</button>
             </div>
             <div class="tab-panel" id="statusline-win">
               <div class="prompt-card">
@@ -1968,7 +2092,7 @@ claude</code></pre>
             </article>
             <article class="card">
               <h3>額度用完</h3>
-              <p>/usage 看何時重置，常不夠再升級。</p>
+              <p><code>/usage</code> 看何時重置，常不夠再升級。</p>
             </article>
             <article class="card">
               <h3>排程沒跑</h3>
@@ -1976,7 +2100,7 @@ claude</code></pre>
             </article>
             <article class="card">
               <h3>結果怪怪的</h3>
-              <p>直接說哪裡不對；改不好就 /clear 重來。</p>
+              <p>直接說哪裡不對；改不好就 <code>/clear</code> 重來。</p>
             </article>
           </div>
         </section>
