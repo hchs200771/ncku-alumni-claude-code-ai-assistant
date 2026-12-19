@@ -32,6 +32,10 @@ test('ids are unique and tabs reference existing panels', () => {
 });
 
 test('course content stays free of Git and Lovable', () => {
-  const body = html.slice(html.indexOf('<main'), html.indexOf('</main>'));
+  // 唯一例外：「改壞了怎麼辦」那頁預告進階班會教 Git
+  const teaser = /<p class="callout" data-teaser="git">[^<]*<\/p>/g;
+  const main = html.slice(html.indexOf('<main'), html.indexOf('</main>'));
+  assert.equal((main.match(teaser) ?? []).length, 1);
+  const body = main.replace(teaser, '');
   assert.doesNotMatch(body, /\bgit\b|github|lovable/i);
 });

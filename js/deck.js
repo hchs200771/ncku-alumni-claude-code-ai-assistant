@@ -50,13 +50,14 @@ function render() {
 }
 function go(c, s) {
   [chapter, slide] = bounds(c, s);
-  const hash = `#/${chapter}/${slide}`;
+  // 網址從 1 起算，跟畫面上的「第 8 章・7/8」一致；程式內部仍從 0 起算
+  const hash = `#/${chapter + 1}/${slide + 1}`;
   if (location.hash !== hash) location.hash = hash;
   render();
 }
 function restore() {
   const match = location.hash.match(/^#\/(\d+)\/(\d+)$/);
-  [chapter, slide] = bounds(match ? +match[1] : 0, match ? +match[2] : 0);
+  [chapter, slide] = bounds(match ? +match[1] - 1 : 0, match ? +match[2] - 1 : 0);
   render();
 }
 function move(direction) {
@@ -194,4 +195,4 @@ window.addEventListener('hashchange', restore);
 initTabs();
 initCopy();
 restore();
-if (!location.hash) history.replaceState(null, '', '#/0/0');
+if (!location.hash) history.replaceState(null, '', '#/1/1');

@@ -540,6 +540,58 @@ kbd {
   flex-shrink: 0;
 }
 
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  min-height: 0;
+  flex: 1;
+}
+
+.contact-card {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  color: var(--text);
+  background: var(--surface);
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 10%);
+}
+
+.contact-card img {
+  display: block;
+  width: 100%;
+  min-height: 0;
+  flex: 1;
+  object-fit: cover;
+  object-position: top;
+}
+
+.contact-caption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 12px;
+  padding: 10px 14px;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.contact-caption strong {
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 750px) {
+  .contact-cards { grid-template-columns: 1fr; flex: none; min-height: max-content; grid-auto-rows: max-content; }
+  .contact-card img { max-height: 38vh; flex: none; object-fit: contain; }
+  .contact-caption { font-size: .95rem; }
+}
+
 .survey-block img {
   display: block;
   box-sizing: content-box;
@@ -3153,4 +3205,293 @@ pre.cmd code {
 
 .mode-table .mode-pick td {
   background: var(--accent-soft);
+}
+
+/* 左邊步驟、右邊可複製的長範本 */
+.template-side {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.template-side .prompt-card,
+.template-side pre.cmd {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.template-side pre.cmd {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  line-height: 1.4;
+}
+
+.template-side pre.cmd code {
+  font-size: 1.134rem;
+}
+
+@media (max-width: 750px) {
+  .template-side {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 報告成果截圖：圖放大，說明收窄 */
+@media (min-width: 751px) {
+  .shot-side-report {
+    grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr);
+  }
+}
+
+/* 兩張報告截圖並排 */
+.report-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+  max-width: 1120px;
+}
+
+.report-pair .shot {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+@media (max-width: 750px) {
+  .report-pair {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 長 prompt 的投影片：收緊行距，一畫面看完 */
+@media (min-width: 751px) {
+  #analyst .slide-dense > .prompt-card > pre.cmd {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    margin: 8px 0;
+  }
+}
+
+/* ==========================================================
+   Vercel 教學：截圖局部裁切、部署成功頁、控制台上傳入口
+   ========================================================== */
+
+/* Vercel 三張完整截圖，下方搭配簡明說明 */
+.vercel-full-slide .vercel-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.vercel-full-slide .vercel-shot {
+  width: min(100%, 1000px);
+  flex-shrink: 0;
+}
+
+.vercel-full-slide .shot-legend,
+.vercel-full-slide .vercel-side > div {
+  width: min(100%, 1000px);
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.vercel-full-slide .shot-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  padding-left: 1.5em;
+  font-size: .94em;
+}
+
+.vercel-full-slide h2 { margin: 4px 0; }
+.vercel-full-slide > .eyebrow { margin: 0; }
+.vercel-full-slide .shot-side { margin-block: 0; }
+
+@media (min-width: 751px) {
+  .vercel-full-slide { padding-top: 12px; padding-bottom: 12px; }
+  .vercel-full-slide .vercel-shot { width: min(100%, 1000px, max(850px, 122vh)); }
+}
+
+@media (max-width: 750px) {
+  .vercel-full-slide .vercel-shot { width: 100%; }
+}
+
+/* 外框：標示（shot-mark）用它的百分比定位，所以外框大小要跟裁切區一致 */
+.vercel-frame {
+  position: relative;
+  min-width: 0;
+}
+
+/* 裁切區：只露出要看的範圍，超出的部分隱藏（帳號、其他選單） */
+.vercel-crop {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px var(--border);
+}
+
+/* 內層：整張原圖等比例放在裁切區裡，標示座標仍是原圖的百分比 */
+.vercel-canvas {
+  position: absolute;
+}
+
+.vercel-canvas img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* 不裁切的整張圖 */
+.vercel-full img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px var(--border);
+}
+
+/* 控制台選單：原圖 x260–665、y0–240 */
+.vercel-crop--menu {
+  aspect-ratio: 405 / 240;
+}
+
+.vercel-crop--menu .vercel-canvas {
+  width: 375.31%;
+  left: -64.2%;
+  top: 0;
+}
+
+/* 新增專案表單：原圖 x280–1000、y300–565 */
+.vercel-crop--form {
+  aspect-ratio: 720 / 265;
+}
+
+.vercel-crop--form .vercel-canvas {
+  width: 177.78%;
+  left: -38.89%;
+  top: -113.21%;
+}
+
+/* Drop 頁中央上傳區：原圖 x350–930、y190–440 */
+.vercel-crop--drop {
+  aspect-ratio: 580 / 250;
+}
+
+.vercel-crop--drop .vercel-canvas {
+  width: 220.69%;
+  left: -60.34%;
+  top: -28.96%;
+}
+
+/* 專案頁網址與狀態：原圖 x668–1038、y208–358 */
+.vercel-crop--project {
+  aspect-ratio: 370 / 150;
+}
+
+.vercel-crop--project .vercel-canvas {
+  width: 345.95%;
+  left: -180.54%;
+  top: -126.05%;
+}
+
+/* 更新專案表單：原圖 x300–980、y188–543 */
+.vercel-crop--update {
+  aspect-ratio: 680 / 355;
+}
+
+.vercel-crop--update .vercel-canvas {
+  width: 188.24%;
+  left: -44.12%;
+  top: -78.05%;
+}
+
+/* 部署成功卡片：原圖 x68–610、y115–506（不含帳號） */
+.vercel-crop--success {
+  aspect-ratio: 542 / 391;
+}
+
+.vercel-crop--success .vercel-canvas {
+  width: 134.69%;
+  left: -12.55%;
+  top: -29.41%;
+}
+
+.vercel-shot {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+/* 選單截圖：左邊留空間放編號，寬度不超過 440px，避免放大後太糊 */
+.vercel-shot--menu {
+  max-width: 440px;
+  width: calc(100% - 30px);
+  margin-left: 30px;
+}
+
+/* 步驟 2：圖欄約 60%，說明欄在右邊 */
+@media (min-width: 751px) {
+  #website .slide.vercel-tight {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  .vercel-side {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  }
+}
+
+/* 「從 Vercel 控制台上傳」：預設收起，展開後兩張圖並排 */
+.vercel-alt {
+  margin-top: 14px;
+  padding: 8px 16px 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.vercel-alt > summary {
+  padding: 4px 0;
+  color: var(--accent);
+  font-size: 1.26rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.vercel-alt-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 10px;
+  align-items: start;
+}
+
+.vercel-alt-grid .step-list {
+  margin: 10px 0 0;
+}
+
+@media (max-width: 750px) {
+  .vercel-alt-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* 部署成功頁（1280x800）：縮小圖欄與垂直間距，避免按鈕被底欄擋住；手機維持單欄 */
+@media (min-width: 751px) {
+  #website .slide:has(.vercel-crop--success) {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  #website .slide:has(.vercel-crop--success) .lead {
+    margin-top: 4px;
+    margin-bottom: 4px;
+  }
+
+  #website .slide:has(.vercel-crop--success) .shot-side {
+    grid-template-columns: min(43%, 56vh) minmax(0, 1fr);
+  }
 }
