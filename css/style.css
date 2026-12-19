@@ -66,7 +66,7 @@
 
 /* rem 跟著放大：投影片在教室投影時要看得清楚 */
 html {
-  font-size: 112.5%;
+  font-size: 118.75%;
 }
 
 body {
@@ -75,7 +75,7 @@ body {
     radial-gradient(1100px 520px at 85% -10%, color-mix(in srgb, var(--warm) 22%, transparent), transparent 65%),
     var(--bg);
   color: var(--ink);
-  font-size: 23px;
+  font-size: 24px;
   line-height: 1.65;
   overflow: hidden;
 }
@@ -2594,11 +2594,11 @@ pre.cmd code {
   }
 
   html {
-    font-size: 100%;
+    font-size: 106.25%;
   }
 
   body {
-    font-size: 17px;
+    font-size: 18px;
   }
 
   .deck-header {
