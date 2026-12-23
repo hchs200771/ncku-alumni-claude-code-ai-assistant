@@ -11,7 +11,7 @@
       // 新增 js/ 裡的檔案時，記得把檔名加進 MODULES。
       (() => {
         const version = Date.now();
-        const MODULES = ['deck', 'copy', 'tabs'];
+        const MODULES = ['deck', 'copy', 'tabs', 'fit'];
         const imports = {};
         for (const name of MODULES) imports[`./js/${name}.js`] = `./js/${name}.js?v=${version}`;
 
