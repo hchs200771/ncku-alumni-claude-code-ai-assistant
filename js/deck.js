@@ -1,4 +1,5 @@
 import { initCopy } from './copy.js';
+import { fitSlide } from './fit.js';
 import { initTabs } from './tabs.js';
 const chapters = [...document.querySelectorAll('.chapter')];
 const slides = chapters.map(c => [...c.querySelectorAll(':scope > .slide')]);
@@ -16,6 +17,7 @@ function bounds(c, s) {
   return [c, Math.max(0, Math.min(slides[c].length - 1, s))];
 }
 function render() {
+  fitSlide(slides[chapter][slide]);
   chapters.forEach((element, c) => {
     element.style.transform = `translateX(${(c - chapter) * 100}%)`;
     element.inert = c !== chapter || overviewOpen;
@@ -192,6 +194,11 @@ theme.addEventListener('click', () => {
   } catch {}
 });
 window.addEventListener('hashchange', restore);
+// 會改變內容高度的事：視窗縮放、切換分頁、展開收合、圖片載入
+const refit = () => requestAnimationFrame(() => fitSlide(slides[chapter][slide]));
+window.addEventListener('resize', refit);
+for (const type of ['click', 'keyup', 'toggle', 'load'])
+  document.getElementById('deck').addEventListener(type, refit, true);
 initTabs();
 initCopy();
 restore();

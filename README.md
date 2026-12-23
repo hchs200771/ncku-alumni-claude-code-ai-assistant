@@ -75,6 +75,7 @@ python3 -m http.server 8000
 | `img/vercel/`      | Vercel 上線步驟截圖（帳號名稱已遮蔽）       |
 | `img/qr/`          | 課後問卷 QR Code                            |
 | `js/deck.js`       | 2D 導覽、hash、總覽、觸控與主題             |
+| `js/fit.js`        | 逐張算出塞得進一頁的最大字級（手機不啟用）  |
 | `js/copy.js`       | 指令複製按鈕與 clipboard fallback           |
 | `js/tabs.js`       | 可重用的 OS 分頁與鍵盤操作                  |
 | `tests/`           | 章節結構、資源連結、分頁 id 檢查            |
