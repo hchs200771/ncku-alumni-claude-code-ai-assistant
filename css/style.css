@@ -26,8 +26,8 @@
   --key-bg: #ffffff;
   --key-ink: #2e211a;
   --key-border: #b98a68;
-  --header-height: 64px;
-  --footer-height: 77px;
+  --header-height: 48px;
+  --footer-height: 48px;
   font-family:
     system-ui,
     -apple-system,
@@ -136,7 +136,7 @@ code {
 }
 
 p {
-  margin: 0.7em 0;
+  margin: 0.5em 0;
 }
 
 h1,
@@ -144,7 +144,7 @@ h2,
 h3,
 h4 {
   line-height: 1.25;
-  margin: 0 0 0.7em;
+  margin: 0 0 0.45em;
   font-weight: 730;
 }
 
@@ -155,7 +155,7 @@ h1 {
 }
 
 h2 {
-  font-size: clamp(1.7rem, 3.3vw, 3rem);
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
   letter-spacing: -0.025em;
 }
 
@@ -169,6 +169,7 @@ h4 {
 
 ul,
 ol {
+  margin: 0.5em 0;
   padding-left: 1.35em;
 }
 
@@ -224,7 +225,7 @@ kbd {
   align-items: center;
   justify-content: space-between;
   gap: 15px;
-  padding: 0 4vw;
+  padding: 0 max(24px, 3vw);
   border-bottom: 1px solid var(--border);
   font-size: 1.26rem;
   letter-spacing: 0.025em;
@@ -269,16 +270,11 @@ kbd {
   flex-direction: column;
   align-items: stretch;
   justify-content: safe center;
-  padding: clamp(24px, 4vw, 60px) max(5vw, calc((100vw - 1200px) / 2));
+  /* 字級由 js/fit.js 逐張設定 zoom；留白跟著一起縮放 */
+  padding: 16px max(40px, calc((100% - 1900px) / 2));
   overflow-y: auto;
   overscroll-behavior: contain;
   transition: transform 0.4s cubic-bezier(0.22, 0.8, 0.3, 1);
-}
-
-.slide > p,
-.slide > ul,
-.slide > ol {
-  max-width: 960px;
 }
 
 .slide > h1,
@@ -291,7 +287,7 @@ kbd {
   display: flex;
   align-items: center;
   gap: 18px;
-  padding: 0 4vw;
+  padding: 0 max(24px, 3vw);
   font-size: 1.26rem;
 }
 
@@ -301,9 +297,9 @@ kbd {
 
 .nav-controls {
   display: grid;
-  grid-template-columns: repeat(3, 34px);
-  grid-template-rows: repeat(2, 28px);
-  gap: 3px;
+  grid-template-columns: repeat(4, 40px);
+  grid-template-rows: 34px;
+  gap: 4px;
   margin-left: auto;
 }
 
@@ -313,23 +309,12 @@ kbd {
   font-size: 1.26rem;
 }
 
-.nav-controls [data-direction='up'] {
-  grid-column: 2;
-}
-
-.nav-controls [data-direction='left'] {
-  grid-row: 2;
-  grid-column: 1;
-}
-
-.nav-controls [data-direction='down'] {
-  grid-row: 2;
-  grid-column: 2;
-}
-
-.nav-controls [data-direction='right'] {
-  grid-row: 2;
-  grid-column: 3;
+/* 頁首頁尾壓成單列，高度讓給內容 */
+.deck-header button,
+.deck-footer > button {
+  padding: 0 0.7rem;
+  height: 36px;
+  font-size: 1.05rem;
 }
 
 /* 下面還有投影片時，↓ 按鈕會輕輕跳動提醒 */
@@ -416,7 +401,7 @@ kbd {
 }
 
 .eyebrow {
-  margin-bottom: 20px;
+  margin: 0 0 8px;
 }
 
 .tag-row {
@@ -1074,7 +1059,6 @@ kbd {
 
 /* 問答投影片：問題是對話泡泡，回答用縮排和主題色承接 */
 .why-slide .qa {
-  max-width: 960px;
   margin: 12px 0;
 }
 
@@ -1164,7 +1148,7 @@ table {
 
 th,
 td {
-  padding: 12px;
+  padding: 8px 12px;
   border: 1px solid var(--border);
   text-align: left;
 }
@@ -3493,5 +3477,53 @@ pre.cmd code {
 
   #website .slide:has(.vercel-crop--success) .shot-side {
     grid-template-columns: min(43%, 56vh) minmax(0, 1fr);
+  }
+}
+
+/* ==========================================================
+   一頁看完：js/fit.js 逐張設定 zoom（整張縮放）與 --shot（截圖縮放）
+   ========================================================== */
+
+@media (min-width: 751px) {
+  /* 9 點以上的長清單排兩欄，字才不用縮小 */
+  .slide[data-title='要先準備好的帳號'] .step-list,
+  .slide[data-title='資安檢查清單'] .step-list {
+    columns: 2;
+    column-gap: 48px;
+  }
+
+  .slide[data-title='要先準備好的帳號'] .step-list li,
+  .slide[data-title='資安檢查清單'] .step-list li {
+    margin: 0 0 0.5em;
+    break-inside: avoid;
+  }
+
+  /* 展開另一種上傳方式時，先收起原本的截圖，兩種做法各自一頁看完 */
+  .slide:has(> .vercel-alt[open]) > .vercel-side {
+    display: none;
+  }
+
+  /* Vercel 完整截圖：圖左文右，圖才放得大 */
+  .vercel-full-slide .vercel-side {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 28px;
+  }
+
+  .vercel-full-slide .vercel-side > * {
+    width: 100%;
+  }
+
+  .vercel-full-slide .shot-legend {
+    display: block;
+    width: 100%;
+    font-size: 1em;
+  }
+
+  .shot-frame,
+  .vercel-frame {
+    width: calc(100% * var(--shot, 1));
+    margin-inline: auto;
   }
 }
